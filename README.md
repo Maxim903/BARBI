@@ -26,7 +26,7 @@ Plateforme web personnelle de préparation au **SQE1 (Solicitors Qualifying Exam
 - Next.js 15 (App Router), React 19, TypeScript strict (`noUncheckedIndexedAccess`)
 - Tailwind CSS v4, icônes Lucide
 - **Données** : banque de QCM statique en JSON (`/data/questions`) validée au chargement, plus les questions de l'utilisateur
-- **Persistance** : `localStorage` (progression, historique, favoris, questions importées) avec export/import JSON. Aucune base de données ni variable d'environnement n'est nécessaire.
+- **Persistance** : `localStorage` (progression, historique, favoris, questions importées) avec export/import JSON. Aucune base de données ni variable d'environnement n'est nécessaire. Option : enregistrement des questions dans le dépôt GitHub via `/api/questions/save`.
 
 ## Démarrage
 
@@ -55,7 +55,28 @@ La banque intégrée contient **44 QCM** couvrant les 13 matières du référent
 ### Ajouter des questions
 
 - **Dans l'application** : `/bank` → *Ajouter une question* ou *Importer (JSON)*. Les questions importées sont stockées dans le navigateur ; exportez-les depuis l'explorateur.
-- **Dans le code** (pour les rendre permanentes et partagées entre appareils) : déposez un fichier dans `data/questions/`, importez-le dans `src/lib/seed-questions.ts`, puis lancez `npm run validate:questions`.
+- **Dans le dépôt depuis l'application** : bouton « Enregistrer dans data/questions » (voir ci-dessous).
+- **Dans le code** : déposez un fichier dans `data/questions/`, importez-le dans `src/lib/seed-questions.ts`, puis lancez `npm run validate:questions`.
+
+### Enregistrement dans le dépôt (`data/questions/imported/`)
+
+Après l'analyse d'un import JSON (ou depuis l'explorateur, pour les questions déjà stockées dans le navigateur), le bouton **« Enregistrer dans data/questions »** rend les questions permanentes : elles intègrent la banque intégrée et sont disponibles sur tous vos appareils. Elles sont écrites dans `data/questions/imported/<matière>.json` : un `id` existant est mis à jour, et les `id` de la banque d'origine sont réservés.
+
+**En production (Vercel)** : l'application crée un commit sur GitHub, et Vercel redéploie automatiquement en 1 à 2 minutes. Pour l'activer :
+
+1. Créez un *fine-grained personal access token* sur GitHub (Settings → Developer settings → Personal access tokens → Fine-grained tokens), limité au dépôt `Maxim903/BARBI`, avec la permission **Contents : Read and write**.
+2. Dans Vercel → Project → Settings → Environment Variables, ajoutez :
+
+   | Variable | Valeur |
+   | --- | --- |
+   | `GITHUB_TOKEN` | le token |
+   | `GITHUB_REPO` | `Maxim903/BARBI` |
+   | `GITHUB_BRANCH` | `main` |
+   | `ADMIN_SECRET` | un mot de passe de votre choix, demandé dans l'application avant chaque commit |
+
+3. Redéployez. Sans `ADMIN_SECRET`, l'enregistrement reste désactivé, pour que personne d'autre ne puisse écrire dans votre dépôt.
+
+**En local** (`npm run dev`, sans token) : les fichiers sont écrits directement sur le disque, puis il reste à faire `git add`, `commit` et `push`.
 
 ### Format (`public/schema/question.schema.json`)
 
