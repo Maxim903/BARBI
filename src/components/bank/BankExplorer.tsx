@@ -4,13 +4,16 @@ import { useMemo, useState } from "react";
 import { ChevronDown, Download, Search, Star, Trash2 } from "lucide-react";
 import type { Difficulty, FLKCategory, SubjectId } from "@/types";
 import { useProgress } from "@/lib/progress-context";
+import { SEED_QUESTIONS } from "@/lib/seed-questions";
 import { BOX_LABELS } from "@/lib/srs";
 import { SUBJECTS, getSubject } from "@/lib/subjects";
 import { cn, dateKey, downloadJson } from "@/lib/utils";
 import { DifficultyBadge, EmptyState, FlkBadge } from "../ui";
 import { ExplanationPanel, OptionList } from "../exam/OptionList";
+import { RepoSaveBox } from "./RepoSaveBox";
 
 const PAGE_SIZE = 25;
+const SEED_IDS = new Set(SEED_QUESTIONS.map((q) => q.id));
 
 export function BankExplorer() {
   const { bank, progress, toggleFavourite, deleteQuestion } = useProgress();
@@ -45,6 +48,8 @@ export function BankExplorer() {
     });
   }, [bank, progress, query, flk, subject, difficulty, source, status]);
 
+  // Custom questions that are not (yet) part of the deployed built-in bank.
+  const localOnly = progress.customQuestions.filter((q) => !SEED_IDS.has(q.id));
   const subjectOptions = SUBJECTS.filter((s) => flk === "all" || s.flk === flk);
 
   return (
@@ -111,6 +116,17 @@ export function BankExplorer() {
           )}
         </div>
       </div>
+
+      {localOnly.length > 0 && (
+        <details className="card mb-4 p-4">
+          <summary className="cursor-pointer text-sm font-semibold">
+            {localOnly.length} question(s) stockée(s) uniquement dans ce navigateur — les enregistrer dans le dépôt
+          </summary>
+          <div className="mt-3">
+            <RepoSaveBox questions={localOnly} title="Publier mes questions locales dans data/questions" />
+          </div>
+        </details>
+      )}
 
       {filtered.length === 0 ? (
         <EmptyState icon={Search} title="Aucune question ne correspond">

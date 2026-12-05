@@ -8,6 +8,7 @@ import { SUBJECTS, getSubject } from "@/lib/subjects";
 import { IMPORT_TEMPLATE, llmPrompt } from "@/lib/templates";
 import { downloadJson } from "@/lib/utils";
 import { validateQuestionSet, type ValidationResult } from "@/lib/validation";
+import { RepoSaveBox } from "./RepoSaveBox";
 
 export function ImportPanel({ onDone }: { onDone: () => void }) {
   const { addQuestions } = useProgress();
@@ -114,7 +115,7 @@ export function ImportPanel({ onDone }: { onDone: () => void }) {
               <span className="chip bg-success-50 text-success">{validation.valid.length} valide(s)</span>
               {validation.errors.length > 0 && <span className="chip bg-danger-50 text-danger">{validation.errors.length} rejetée(s)</span>}
               <button type="button" className="btn-primary ml-auto" onClick={confirmImport} disabled={validation.valid.length === 0}>
-                <Upload className="h-4 w-4" /> Importer {validation.valid.length} question(s)
+                <Upload className="h-4 w-4" /> Importer dans ce navigateur ({validation.valid.length})
               </button>
             </div>
             {validation.valid.length > 0 && (
@@ -142,6 +143,15 @@ export function ImportPanel({ onDone }: { onDone: () => void }) {
                   </li>
                 ))}
               </ul>
+            )}
+            {validation.valid.length > 0 && (
+              <div className="mt-4 border-t border-slate-100 pt-4">
+                <p className="mb-2 text-xs text-slate-500">
+                  « Importer dans ce navigateur » garde les questions sur cet appareil uniquement. Pour les rendre permanentes et disponibles partout,
+                  enregistrez-les dans le dépôt :
+                </p>
+                <RepoSaveBox questions={validation.valid} onSaved={() => addQuestions(validation.valid)} />
+              </div>
             )}
           </section>
         )}

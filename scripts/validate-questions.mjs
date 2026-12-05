@@ -3,7 +3,7 @@
  * Validates every JSON file in /data/questions (or files passed as arguments).
  * Usage: npm run validate:questions [-- path/to/file.json]
  */
-import { readFileSync, readdirSync } from "node:fs";
+import { readFileSync, readdirSync, statSync } from "node:fs";
 import { join, resolve } from "node:path";
 
 const SUBJECTS = new Set([
@@ -15,7 +15,14 @@ const KEYS = ["A", "B", "C", "D", "E"];
 const dir = resolve("data/questions");
 const files = process.argv.slice(2).length
   ? process.argv.slice(2).map((f) => resolve(f))
-  : readdirSync(dir).filter((f) => f.endsWith(".json")).map((f) => join(dir, f));
+  : walk(dir);
+
+function walk(d) {
+  return readdirSync(d).flatMap((f) => {
+    const p = join(d, f);
+    return statSync(p).isDirectory() ? walk(p) : f.endsWith(".json") ? [p] : [];
+  });
+}
 
 const ids = new Map();
 const perSubject = {};
@@ -29,7 +36,7 @@ for (const file of files) {
   if (!Array.isArray(list)) { console.error(`✗ ${file}: expected an array or { questions: [] }`); errors++; continue; }
   list.forEach((q, i) => {
     total++;
-    const where = `${file.split("/").pop()}#${i + 1} (${q?.id ?? "no id"})`;
+    const where = `${file.replace(dir + "/", "")}#${i + 1} (${q?.id ?? "no id"})`;
     const problems = [];
     if (!q.id) problems.push("missing id");
     else if (ids.has(q.id)) problems.push(`duplicate id (also in ${ids.get(q.id)})`);

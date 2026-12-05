@@ -52,7 +52,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       </header>
       <main className="mx-auto w-full max-w-7xl flex-1 px-4 py-8 sm:px-6">{children}</main>
       <footer className="border-t border-slate-200 py-6 text-center text-xs text-slate-500">
-        MySQE Prep · Outil d&apos;étude personnel, non affilié à la SRA ni à BARBRI. Vos données restent dans ce navigateur.
+        MySQE Prep · Outil d&apos;étude personnel, non affilié à la SRA ni à BARBRI. Votre progression reste dans ce navigateur.
       </footer>
     </div>
   );
