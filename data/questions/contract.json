@@ -1,0 +1,257 @@
+[
+  {
+    "id": "contract-001",
+    "subject": "contract",
+    "topic": "Offer and invitation to treat",
+    "difficulty": "easy",
+    "scenario": "A bicycle shop places a racing bicycle in its window with a label reading 'Special offer – £450'. The label should have read £1,450. A customer enters the shop the next morning, places £450 in cash on the counter and says, 'I accept your offer for the bicycle in the window.' The shop owner notices the error and refuses to sell the bicycle at that price.",
+    "question": "Which of the following best describes the legal position?",
+    "options": [
+      {
+        "key": "A",
+        "text": "A binding contract was formed because the use of the words 'Special offer' converts the display into a unilateral offer to the world.",
+        "explanation": "Incorrect. Commercial labelling such as 'special offer' does not, without more, show an intention to be bound. Carlill v Carbolic Smoke Ball Co is distinguishable as it involved a clear promise in return for performance and a deposit showing sincerity."
+      },
+      {
+        "key": "B",
+        "text": "A binding contract was formed when the customer placed the cash on the counter, because the label was an offer which the customer accepted.",
+        "explanation": "Incorrect. A display of goods with a price is not an offer; there was therefore nothing for the customer to accept."
+      },
+      {
+        "key": "C",
+        "text": "A binding contract was formed, but the shop may rescind it for unilateral mistake as to price.",
+        "explanation": "Incorrect. The question of mistake does not arise because no contract was ever formed. Unilateral mistake as to a term (Hartog v Colin & Shields) is relevant only where an apparent offer has been accepted."
+      },
+      {
+        "key": "D",
+        "text": "No contract was formed, because the customer did not use the words 'I agree to buy'.",
+        "explanation": "Incorrect. No particular form of words is required for acceptance. The reason there is no contract is the legal characterisation of the display, not the wording used."
+      },
+      {
+        "key": "E",
+        "text": "No contract was formed, because the window display was an invitation to treat and the customer's statement was an offer which the shop was free to reject.",
+        "explanation": "Correct. Goods displayed in a shop window are an invitation to treat (Fisher v Bell; Pharmaceutical Society v Boots). The customer makes the offer, which the shop may accept or reject."
+      }
+    ],
+    "correct": "E",
+    "explanation": "A shop window display is an invitation to treat. The customer makes the offer at the till and the shopkeeper remains free to accept or reject it, so no contract arose.",
+    "references": [
+      "Fisher v Bell [1961] 1 QB 394",
+      "Pharmaceutical Society of GB v Boots Cash Chemists [1953] 1 QB 401",
+      "Carlill v Carbolic Smoke Ball Co [1893] 1 QB 256"
+    ]
+  },
+  {
+    "id": "contract-002",
+    "subject": "contract",
+    "topic": "Acceptance – postal rule",
+    "difficulty": "medium",
+    "scenario": "On 1 June a wholesaler writes to a retailer offering to sell 500 units of stock at £20 each. The letter says nothing about how acceptance must be communicated. The retailer receives the letter on 3 June and posts a properly addressed and stamped letter of acceptance that afternoon. On 4 June the wholesaler, having received a better offer, posts a letter revoking its offer, which reaches the retailer on 6 June. The retailer's acceptance letter is lost in the post and never arrives.",
+    "question": "Which of the following best describes whether a contract exists?",
+    "options": [
+      {
+        "key": "A",
+        "text": "No contract exists, because acceptance must be received by the offeror to be effective.",
+        "explanation": "Incorrect. That is the general rule, but the postal rule is an exception where post is a reasonable means of acceptance."
+      },
+      {
+        "key": "B",
+        "text": "No contract exists, because the wholesaler's revocation was posted before the acceptance was received.",
+        "explanation": "Incorrect. The postal rule does not apply to revocation; revocation is effective only when actually communicated (Byrne v Van Tienhoven). In any event acceptance was complete on 3 June."
+      },
+      {
+        "key": "C",
+        "text": "A contract was formed on 3 June when the letter of acceptance was posted, even though it was never received.",
+        "explanation": "Correct. Where post is a reasonable means of acceptance and the offeror has not excluded the rule, acceptance is complete on posting (Adams v Lindsell), even if the letter is lost (Household Fire Insurance v Grant)."
+      },
+      {
+        "key": "D",
+        "text": "A contract was formed on 6 June when the revocation was received, because the retailer had by then accepted.",
+        "explanation": "Incorrect. The date of receipt of revocation is irrelevant to when the contract was formed; formation occurred on posting."
+      },
+      {
+        "key": "E",
+        "text": "No contract exists, because the wholesaler's offer lapsed when it received a better offer from a third party.",
+        "explanation": "Incorrect. Receipt of a better offer has no effect on an outstanding offer; only an effective revocation, rejection, lapse of time or death can terminate it."
+      }
+    ],
+    "correct": "C",
+    "explanation": "Under the postal rule, acceptance by post takes effect on posting where post is a reasonable means of communication and the offeror has not excluded it. Revocation, by contrast, must be received.",
+    "references": [
+      "Adams v Lindsell (1818) 1 B & Ald 681",
+      "Household Fire Insurance Co v Grant (1879) 4 Ex D 216",
+      "Byrne & Co v Van Tienhoven (1880) 5 CPD 344",
+      "Holwell Securities v Hughes [1974] 1 WLR 155"
+    ]
+  },
+  {
+    "id": "contract-003",
+    "subject": "contract",
+    "topic": "Consideration – practical benefit",
+    "difficulty": "medium",
+    "scenario": "A main contractor engages a carpentry subcontractor to fit out 20 flats for £40,000. Part-way through, the subcontractor runs into financial difficulty because it underpriced the job. The main contractor, which faces a penalty clause under its own contract with the developer if the flats are late, promises to pay the subcontractor an extra £10,000 to ensure the work is completed on time. The subcontractor had not threatened to stop work. The subcontractor completes on time, but the main contractor refuses to pay the extra £10,000, arguing that the subcontractor was only doing what it was already obliged to do.",
+    "question": "Which of the following best describes whether the promise to pay the extra £10,000 is enforceable?",
+    "options": [
+      {
+        "key": "A",
+        "text": "It is enforceable, because the main contractor obtained a practical benefit, avoiding a penalty and the cost of finding a replacement, and there was no economic duress.",
+        "explanation": "Correct. Under Williams v Roffey Bros, where the promisor obtains a practical benefit from the promisee's performance of an existing duty, and the promise was not procured by fraud or economic duress, the practical benefit is good consideration."
+      },
+      {
+        "key": "B",
+        "text": "It is unenforceable, because the promise was not made by deed.",
+        "explanation": "Incorrect. A deed is an alternative to consideration but is not required where valid consideration exists."
+      },
+      {
+        "key": "C",
+        "text": "It is enforceable only by way of promissory estoppel, which can be used as a sword to claim the £10,000.",
+        "explanation": "Incorrect. Promissory estoppel is a shield, not a sword (Combe v Combe). Here the claim succeeds in contract because consideration was provided."
+      },
+      {
+        "key": "D",
+        "text": "It is unenforceable, because the agreement to pay more amounts to a part-payment of a debt within the rule in Pinnel's Case.",
+        "explanation": "Incorrect. Pinnel's Case and Foakes v Beer concern promises to accept less than is owed, not promises to pay more. Williams v Roffey has not been extended to part-payment of debts (Re Selectmove)."
+      },
+      {
+        "key": "E",
+        "text": "It is unenforceable, because performance of an existing contractual duty owed to the promisor can never be good consideration.",
+        "explanation": "Incorrect. That was the position under Stilk v Myrick, but it has been qualified by Williams v Roffey where a practical benefit is obtained."
+      }
+    ],
+    "correct": "A",
+    "explanation": "A promise to pay more for the performance of an existing contractual duty is enforceable if the promisor receives a practical benefit and the promise was not extracted by economic duress or fraud.",
+    "references": [
+      "Williams v Roffey Bros & Nicholls (Contractors) Ltd [1991] 1 QB 1",
+      "Stilk v Myrick (1809) 2 Camp 317",
+      "Re Selectmove Ltd [1995] 1 WLR 474",
+      "Combe v Combe [1951] 2 KB 215"
+    ]
+  },
+  {
+    "id": "contract-004",
+    "subject": "contract",
+    "topic": "Misrepresentation – remedies",
+    "difficulty": "hard",
+    "scenario": "During negotiations for the sale of a restaurant business, the seller tells the buyer that the business has an annual turnover of £300,000. The seller genuinely believes this, but he has not checked the accounts, which show a turnover of £180,000. The buyer relies on the statement and buys the business for £250,000. Six months later the buyer discovers the true figures. The buyer has already made substantial changes to the premises and wishes to claim damages.",
+    "question": "Which of the following best describes the buyer's most advantageous claim?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Rescission only, because damages are not available for innocent misrepresentation.",
+        "explanation": "Incorrect. The misrepresentation is unlikely to be innocent given the seller had not checked the accounts. In any event rescission may be barred here because restitutio in integrum is impossible after substantial changes."
+      },
+      {
+        "key": "B",
+        "text": "A claim for breach of contract, because all pre-contractual statements automatically become terms of the contract.",
+        "explanation": "Incorrect. Pre-contractual statements become terms only if the parties intended them to be (Heilbut Symons v Buckleton). There is no automatic incorporation."
+      },
+      {
+        "key": "C",
+        "text": "A claim for damages for fraudulent misrepresentation, because the seller made a false statement of fact.",
+        "explanation": "Incorrect. Fraud requires knowledge of falsity, absence of belief in its truth, or recklessness (Derry v Peek). The seller honestly believed the statement."
+      },
+      {
+        "key": "D",
+        "text": "A claim for damages under s 2(1) Misrepresentation Act 1967, under which the seller must prove reasonable grounds for his belief, with damages assessed on the fraud measure.",
+        "explanation": "Correct. Under s 2(1) the burden shifts to the representor to prove he had reasonable grounds to believe and did believe the statement was true. Damages are assessed as if the misrepresentation were fraudulent, so all direct losses are recoverable, even if unforeseeable (Royscot Trust v Rogerson)."
+      },
+      {
+        "key": "E",
+        "text": "A claim for damages in the tort of negligent misstatement, which is the only route available for a non-fraudulent misrepresentation.",
+        "explanation": "Incorrect. Hedley Byrne negligent misstatement is available but is less advantageous: the claimant must prove a duty of care and breach, and damages are limited by remoteness under the tort measure."
+      }
+    ],
+    "correct": "D",
+    "explanation": "Section 2(1) of the Misrepresentation Act 1967 reverses the burden of proof and awards damages on the generous tort-of-deceit measure, making it usually the most advantageous claim for a non-fraudulent misrepresentation.",
+    "references": [
+      "Misrepresentation Act 1967, s 2(1)",
+      "Royscot Trust Ltd v Rogerson [1991] 2 QB 297",
+      "Derry v Peek (1889) 14 App Cas 337",
+      "Hedley Byrne & Co v Heller & Partners [1964] AC 465"
+    ]
+  },
+  {
+    "id": "contract-005",
+    "subject": "contract",
+    "topic": "Exclusion clauses – UCTA 1977",
+    "difficulty": "medium",
+    "scenario": "A logistics company engages a contractor to install racking in its warehouse. The contractor's standard terms, which the logistics company signed, include the clause: 'The contractor shall not be liable for any death, personal injury, loss or damage howsoever caused, including by its negligence.' Owing to the contractor's negligent installation, the racking collapses, injuring an employee of the logistics company and destroying stock worth £80,000.",
+    "question": "Which of the following best describes the effect of the clause?",
+    "options": [
+      {
+        "key": "A",
+        "text": "The clause is ineffective because exclusion clauses are always construed contra proferentem and are therefore never enforced.",
+        "explanation": "Incorrect. Contra proferentem resolves genuine ambiguity against the party relying on the clause; it does not invalidate clear clauses. This clause expressly refers to negligence."
+      },
+      {
+        "key": "B",
+        "text": "The clause cannot exclude liability for the personal injury caused by negligence, and the exclusion of liability for the damaged stock is effective only if it satisfies the requirement of reasonableness.",
+        "explanation": "Correct. Under s 2(1) UCTA 1977 liability for death or personal injury resulting from negligence cannot be excluded. Under s 2(2) liability for other loss or damage caused by negligence can be excluded only so far as the term satisfies the reasonableness test in s 11 and Sch 2."
+      },
+      {
+        "key": "C",
+        "text": "The clause is fully effective because it was incorporated by signature and both parties are businesses.",
+        "explanation": "Incorrect. Incorporation by signature (L'Estrange v Graucob) is only the first step; the clause remains subject to statutory control under UCTA 1977."
+      },
+      {
+        "key": "D",
+        "text": "The clause is void in its entirety under the Consumer Rights Act 2015.",
+        "explanation": "Incorrect. The CRA 2015 applies to trader-to-consumer contracts. This is a business-to-business contract governed by UCTA 1977."
+      },
+      {
+        "key": "E",
+        "text": "The clause is effective in relation to the personal injury but void in relation to the property damage.",
+        "explanation": "Incorrect. This reverses the statutory position."
+      }
+    ],
+    "correct": "B",
+    "explanation": "In a B2B contract, UCTA 1977 s 2(1) makes exclusions of liability for negligently caused death or personal injury void; other negligence liability can be excluded only if reasonable (s 2(2), s 11).",
+    "references": [
+      "Unfair Contract Terms Act 1977, ss 2(1), 2(2), 11 and Sch 2",
+      "L'Estrange v F Graucob Ltd [1934] 2 KB 394",
+      "Canada Steamship Lines v The King [1952] AC 192"
+    ]
+  },
+  {
+    "id": "contract-006",
+    "subject": "contract",
+    "topic": "Damages – remoteness",
+    "difficulty": "hard",
+    "scenario": "A dry-cleaning firm buys a large industrial boiler from an engineering company for delivery on 1 March. The engineering company knows the firm intends to use the boiler immediately in its business. Delivery is five months late. During the delay the firm loses its ordinary profits and also loses an exceptionally lucrative contract with a government department, which it had not mentioned to the engineering company.",
+    "question": "Which of the following best describes the damages the dry-cleaning firm can recover?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Both the ordinary profits and the lost government contract, because all losses caused by the breach are recoverable.",
+        "explanation": "Incorrect. Losses caused by a breach are recoverable only if they are not too remote under the Hadley v Baxendale test."
+      },
+      {
+        "key": "B",
+        "text": "Neither loss, because loss of profit is never recoverable in contract.",
+        "explanation": "Incorrect. Loss of profit is recoverable where it falls within the rules on remoteness."
+      },
+      {
+        "key": "C",
+        "text": "The lost government contract only, because it represents the firm's actual expectation loss.",
+        "explanation": "Incorrect. The government contract loss arose from special circumstances not communicated to the defendant and so is too remote."
+      },
+      {
+        "key": "D",
+        "text": "The ordinary profits and the government contract, but reduced by 50% for the firm's failure to mitigate.",
+        "explanation": "Incorrect. There is no indication of a failure to mitigate, and mitigation would not make a remote loss recoverable."
+      },
+      {
+        "key": "E",
+        "text": "The ordinary profits only, because these arise naturally from the breach, while the exceptional profits arose from special circumstances unknown to the defendant.",
+        "explanation": "Correct. Under the first limb of Hadley v Baxendale, losses arising naturally in the usual course of things are recoverable. Exceptional losses are recoverable under the second limb only if in the reasonable contemplation of both parties at the time of contracting (Victoria Laundry v Newman Industries)."
+      }
+    ],
+    "correct": "E",
+    "explanation": "Recoverable losses are those arising naturally from the breach or those within both parties' reasonable contemplation at the time of contracting because of special knowledge.",
+    "references": [
+      "Hadley v Baxendale (1854) 9 Exch 341",
+      "Victoria Laundry (Windsor) Ltd v Newman Industries Ltd [1949] 2 KB 528",
+      "Transfield Shipping v Mercator Shipping (The Achilleas) [2008] UKHL 48"
+    ]
+  }
+]

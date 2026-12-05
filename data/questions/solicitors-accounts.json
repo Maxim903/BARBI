@@ -1,0 +1,203 @@
+[
+  {
+    "id": "accounts-001",
+    "subject": "solicitors-accounts",
+    "topic": "Transfer of costs from client account",
+    "difficulty": "easy",
+    "scenario": "A firm acts for a client in the administration of an estate and holds £20,000 of client money in its client account on the client's behalf. The work is substantially complete and the partner in charge wants to transfer £3,600 (including VAT) from client account to business account in payment of the firm's costs.",
+    "question": "Which of the following must the firm do before making the transfer, under the SRA Accounts Rules?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nothing; the firm may transfer the money at any time once it is entitled to its costs.",
+        "explanation": "Incorrect. Notification is a precondition to the transfer."
+      },
+      {
+        "key": "B",
+        "text": "Obtain the client's written consent to the specific transfer.",
+        "explanation": "Incorrect. The SRA Accounts Rules do not require specific written consent; they require a bill or other written notification of costs."
+      },
+      {
+        "key": "C",
+        "text": "Wait 14 days after completing the work.",
+        "explanation": "Incorrect. The 14-day period relates to transferring business money out of client account after a mixed receipt (Rule 4.2)."
+      },
+      {
+        "key": "D",
+        "text": "Give the client a bill of costs or other written notification of the costs incurred, and transfer only the specific sum identified.",
+        "explanation": "Correct. Under Rule 4.3 SRA Accounts Rules 2019, before transferring client money to pay its costs, the firm must give a bill or other written notification of costs, and the payment must be for the specific sum identified and covered by the funds held."
+      },
+      {
+        "key": "E",
+        "text": "Obtain the approval of the firm's Compliance Officer for Finance and Administration (COFA).",
+        "explanation": "Incorrect. There is no requirement for COFA approval of individual transfers."
+      }
+    ],
+    "correct": "D",
+    "explanation": "Client money may be used to pay the firm's costs only after a bill or written notification has been given, and only for the sum identified.",
+    "references": [
+      "SRA Accounts Rules 2019, Rules 4.3 and 5.1"
+    ]
+  },
+  {
+    "id": "accounts-002",
+    "subject": "solicitors-accounts",
+    "topic": "Breaches and their correction",
+    "difficulty": "medium",
+    "scenario": "A firm's cashier, intending to pay a £5,000 deposit on behalf of Client A, mistakenly uses money held in client account for Client B, for whom the firm holds £7,000. The firm holds no money at all for Client A. The error is discovered at the end of the day.",
+    "question": "Which of the following best describes what the firm must do?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Notify Client B and wait until Client A sends £5,000 to replace the money.",
+        "explanation": "Incorrect. The breach must be corrected promptly; it cannot await Client A's funds."
+      },
+      {
+        "key": "B",
+        "text": "Promptly replace the £5,000 by transferring money from business account to client account, and correct the ledgers.",
+        "explanation": "Correct. Rule 6.1 requires breaches to be corrected promptly upon discovery, including replacing any money improperly withdrawn from client account. The firm should transfer business money into client account and record the payment on Client A's ledger."
+      },
+      {
+        "key": "C",
+        "text": "Do nothing, because the overall balance on client account still exceeds the sum paid.",
+        "explanation": "Incorrect. Using one client's money for another client is a breach regardless of the overall balance (Rule 5.2 prohibits payments for a client from money held for another client without authority)."
+      },
+      {
+        "key": "D",
+        "text": "Report the matter to the SRA immediately and take no other action until it responds.",
+        "explanation": "Incorrect. Prompt correction is required. A reporting obligation arises for serious breaches, but correction is not postponed."
+      },
+      {
+        "key": "E",
+        "text": "Debit Client B's ledger and credit Client A's ledger to show the transfer.",
+        "explanation": "Incorrect. That would record an inter-client transfer which was never authorised and would leave Client B's money improperly used."
+      }
+    ],
+    "correct": "B",
+    "explanation": "Any shortfall caused by a breach must be replaced promptly from the firm's own (business) money.",
+    "references": [
+      "SRA Accounts Rules 2019, Rules 5.1, 5.2 and 6.1"
+    ]
+  },
+  {
+    "id": "accounts-003",
+    "subject": "solicitors-accounts",
+    "topic": "Interest on client money",
+    "difficulty": "easy",
+    "scenario": "A firm holds £250,000 on behalf of a client for four months pending completion of a complex commercial transaction. The firm has a written interest policy, but the client's retainer letter is silent on interest. The firm proposes to retain all the interest earned on the client account.",
+    "question": "Which of the following best describes the firm's obligation?",
+    "options": [
+      {
+        "key": "A",
+        "text": "The firm must pay the client all the interest actually earned, without deduction.",
+        "explanation": "Incorrect. The obligation is to pay a fair sum, which need not be all the interest actually earned."
+      },
+      {
+        "key": "B",
+        "text": "The firm must pay interest only if the sum held exceeds £1 million.",
+        "explanation": "Incorrect. The 2019 Rules contain no fixed monetary threshold."
+      },
+      {
+        "key": "C",
+        "text": "The firm must pay interest at the statutory rate of 8% under the Late Payment of Commercial Debts (Interest) Act 1998.",
+        "explanation": "Incorrect. That Act concerns late payment of commercial debts and is irrelevant to interest on client money."
+      },
+      {
+        "key": "D",
+        "text": "The firm may keep the interest, because client money is held in the firm's name.",
+        "explanation": "Incorrect. The interest belongs in fairness to the client; holding money in the firm's name does not alter this."
+      },
+      {
+        "key": "E",
+        "text": "The firm must account to the client for a fair sum of interest, unless it has agreed otherwise in writing with the client.",
+        "explanation": "Correct. Rule 7.1 requires a fair sum of interest to be accounted for; Rule 7.2 permits the parties to contract out by written agreement. Simply having an internal policy is not a written agreement with this client."
+      }
+    ],
+    "correct": "E",
+    "explanation": "Firms must account for a fair sum of interest on client money, unless otherwise agreed in writing.",
+    "references": [
+      "SRA Accounts Rules 2019, Rules 7.1 and 7.2"
+    ]
+  },
+  {
+    "id": "accounts-004",
+    "subject": "solicitors-accounts",
+    "topic": "Double-entry bookkeeping – delivering a bill",
+    "difficulty": "medium",
+    "scenario": "A firm delivers a bill to a client for profit costs of £1,000 plus VAT at 20%. The firm holds no money for this client. The bill is not yet paid.",
+    "question": "Which of the following correctly records the delivery of the bill in the firm's accounts?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Debit profit costs ledger £1,000; debit HMRC VAT ledger £200; credit client ledger (business section) £1,200.",
+        "explanation": "Incorrect. These entries are reversed."
+      },
+      {
+        "key": "B",
+        "text": "No entries are made until the bill is paid.",
+        "explanation": "Incorrect. Under accruals accounting, entries are made when the bill is delivered."
+      },
+      {
+        "key": "C",
+        "text": "Debit client ledger (business section) £1,200; credit profit costs ledger £1,000; credit HMRC VAT ledger £200.",
+        "explanation": "Correct. The client owes the firm £1,200 (debit in business section). The firm has earned income of £1,000 (credit profit costs) and owes £200 output VAT to HMRC (credit VAT ledger)."
+      },
+      {
+        "key": "D",
+        "text": "Debit client ledger (client section) £1,200; credit client cash account £1,200.",
+        "explanation": "Incorrect. No client money is involved; delivering a bill is a business account transaction."
+      },
+      {
+        "key": "E",
+        "text": "Debit business cash account £1,200; credit client ledger (business section) £1,200.",
+        "explanation": "Incorrect. No money has been received, so the cash account is not affected."
+      }
+    ],
+    "correct": "C",
+    "explanation": "Delivering a bill: DR client ledger (business), CR profit costs, CR HMRC VAT.",
+    "references": [
+      "SRA Accounts Rules 2019, Rule 8.1 (accounting records)",
+      "Value Added Tax Act 1994"
+    ]
+  },
+  {
+    "id": "accounts-005",
+    "subject": "solicitors-accounts",
+    "topic": "Mixed payments",
+    "difficulty": "medium",
+    "scenario": "A firm receives a single cheque for £2,400 from a client. Of this, £1,800 is to pay the firm's bill for profit costs and VAT, which has already been delivered, and £600 is on account of a court fee to be paid next month.",
+    "question": "Which of the following best describes how the firm may deal with the cheque?",
+    "options": [
+      {
+        "key": "A",
+        "text": "It must either allocate the payment promptly between the accounts, or pay it all into client account and transfer the £1,800 business money out within 14 days of receipt.",
+        "explanation": "Correct. Rule 4.2 provides that a mixed payment must be allocated promptly to the correct account, or paid into client account with the business money removed within 14 days."
+      },
+      {
+        "key": "B",
+        "text": "It may pay the whole cheque into business account because the court fee is a disbursement.",
+        "explanation": "Incorrect. Money received on account of an unpaid disbursement is client money (Rule 2.1(d))."
+      },
+      {
+        "key": "C",
+        "text": "It must pay the whole cheque into business account and transfer £600 to client account within 14 days.",
+        "explanation": "Incorrect. Client money must be paid promptly into client account (Rule 2.3); a mixed payment cannot be paid entirely into business account."
+      },
+      {
+        "key": "D",
+        "text": "It must return the cheque to the client and request two separate payments.",
+        "explanation": "Incorrect. The Rules expressly provide for mixed payments."
+      },
+      {
+        "key": "E",
+        "text": "It may pay the whole cheque into client account and leave the £1,800 there until the file is closed.",
+        "explanation": "Incorrect. Business money must not be held in client account beyond what the Rules permit (Rule 4.1); it must be withdrawn within 14 days."
+      }
+    ],
+    "correct": "A",
+    "explanation": "Mixed receipts are split promptly, or paid into client account with business money transferred out within 14 days.",
+    "references": [
+      "SRA Accounts Rules 2019, Rules 2.1, 2.3, 4.1 and 4.2"
+    ]
+  }
+]

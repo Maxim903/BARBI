@@ -1,0 +1,211 @@
+[
+  {
+    "id": "tort-001",
+    "subject": "tort",
+    "topic": "Psychiatric injury – secondary victims",
+    "difficulty": "medium",
+    "scenario": "A man is watching a live television news broadcast of a fire at a stadium. The broadcast does not show identifiable individuals, but he knows his younger brother, with whom he has a very close relationship, is attending the event. He later learns that his brother was seriously injured because the stadium operator negligently failed to maintain fire exits. The man develops a recognised psychiatric illness as a result of the shock of watching the broadcast.",
+    "question": "Which of the following best describes whether the man is likely to succeed in a negligence claim against the stadium operator?",
+    "options": [
+      {
+        "key": "A",
+        "text": "He is likely to succeed, because psychiatric injury to a close relative was reasonably foreseeable.",
+        "explanation": "Incorrect. Reasonable foreseeability alone is insufficient for secondary victims; the additional Alcock control mechanisms must also be satisfied."
+      },
+      {
+        "key": "B",
+        "text": "He is likely to succeed, because siblings are presumed to have a close tie of love and affection.",
+        "explanation": "Incorrect. The presumption applies to parents, children and spouses/fiancés. Siblings must prove the close tie; but even if proved, proximity in time and space is lacking."
+      },
+      {
+        "key": "C",
+        "text": "He is unlikely to succeed, because psychiatric injury is never recoverable in negligence.",
+        "explanation": "Incorrect. A recognised psychiatric illness is recoverable by primary victims and by secondary victims who satisfy the Alcock criteria."
+      },
+      {
+        "key": "D",
+        "text": "He is unlikely to succeed, because he did not perceive the event or its immediate aftermath with his own unaided senses.",
+        "explanation": "Correct. Under Alcock v Chief Constable of South Yorkshire, a secondary victim must perceive the event or its immediate aftermath with his own unaided senses. Watching a broadcast which does not depict identifiable individuals does not satisfy this requirement."
+      },
+      {
+        "key": "E",
+        "text": "He is likely to succeed as a primary victim, because he was put in fear for his brother's safety.",
+        "explanation": "Incorrect. A primary victim is someone within the zone of physical danger (Page v Smith). The man was never in physical danger."
+      }
+    ],
+    "correct": "D",
+    "explanation": "Secondary victims must satisfy the Alcock control mechanisms, including proximity in time and space and perception with their own unaided senses. These limits were reaffirmed by the Supreme Court in Paul v Royal Wolverhampton NHS Trust.",
+    "references": [
+      "Alcock v Chief Constable of South Yorkshire Police [1992] 1 AC 310",
+      "Page v Smith [1996] AC 155",
+      "Paul v Royal Wolverhampton NHS Trust [2024] UKSC 1"
+    ]
+  },
+  {
+    "id": "tort-002",
+    "subject": "tort",
+    "topic": "Causation – 'but for' test",
+    "difficulty": "easy",
+    "scenario": "A patient attends a hospital emergency department complaining of severe vomiting after drinking tea at work. The duty doctor refuses to examine him and sends him home, telling him to see his GP. The patient dies five hours later of arsenic poisoning. Expert evidence establishes that, even if he had been examined and admitted immediately, it was too late for any antidote to be administered effectively and he would have died in any event.",
+    "question": "Which of the following best describes the hospital's liability in negligence?",
+    "options": [
+      {
+        "key": "A",
+        "text": "The hospital is not liable, because no duty of care is owed to a patient who has not been formally admitted.",
+        "explanation": "Incorrect. A hospital owes a duty of care to those presenting at its emergency department."
+      },
+      {
+        "key": "B",
+        "text": "The hospital is not liable, because the breach was not a 'but for' cause of the death.",
+        "explanation": "Correct. Applying Barnett v Chelsea & Kensington Hospital Management Committee, the patient would have died even without the breach, so causation is not established."
+      },
+      {
+        "key": "C",
+        "text": "The hospital is liable for loss of a chance of survival.",
+        "explanation": "Incorrect. On the evidence there was no chance of survival, and in any event loss of a chance is not recoverable in clinical negligence personal injury claims (Gregg v Scott)."
+      },
+      {
+        "key": "D",
+        "text": "The hospital is liable, because the arsenic poisoning was a novus actus interveniens.",
+        "explanation": "Incorrect. The poisoning preceded the breach and was the cause of death; an intervening act breaks the chain of causation and would assist the defendant, not the claimant."
+      },
+      {
+        "key": "E",
+        "text": "The hospital is liable, because the doctor breached his duty of care by failing to examine the patient.",
+        "explanation": "Incorrect. Breach alone is insufficient; the claimant must also prove that the breach caused the loss."
+      }
+    ],
+    "correct": "B",
+    "explanation": "The claimant must prove on the balance of probabilities that, but for the defendant's breach, the harm would not have occurred.",
+    "references": [
+      "Barnett v Chelsea & Kensington Hospital Management Committee [1969] 1 QB 428",
+      "Gregg v Scott [2005] UKHL 2"
+    ]
+  },
+  {
+    "id": "tort-003",
+    "subject": "tort",
+    "topic": "Occupiers' liability – child visitors",
+    "difficulty": "medium",
+    "scenario": "An eight-year-old girl visits a public garden centre with her father. While her father is choosing plants, she wanders to an unfenced display bed containing a shrub bearing bright red berries which look like cherries. The berries are highly poisonous, which the garden centre knows. There is a small sign at adult eye level saying 'Do not touch plants'. The girl eats several berries and becomes seriously ill.",
+    "question": "Which of the following best describes the garden centre's likely liability?",
+    "options": [
+      {
+        "key": "A",
+        "text": "The garden centre is not liable, because responsibility rests solely with the father under the principle in Phipps v Rochester Corporation.",
+        "explanation": "Incorrect. Phipps concerned very young children whose parents would be expected to supervise them in an obviously dangerous place; here the danger was concealed and known to the occupier. Any parental fault might at most reduce damages."
+      },
+      {
+        "key": "B",
+        "text": "The garden centre is liable only under the Occupiers' Liability Act 1984.",
+        "explanation": "Incorrect. The 1984 Act applies to non-visitors. As a visitor, the girl is owed the common duty of care under the 1957 Act."
+      },
+      {
+        "key": "C",
+        "text": "The garden centre is not liable, because the warning sign discharged its duty under the Occupiers' Liability Act 1957.",
+        "explanation": "Incorrect. Under s 2(4)(a) a warning discharges the duty only if, in all the circumstances, it was enough to enable the visitor to be reasonably safe. A small sign at adult eye level is unlikely to suffice for a child."
+      },
+      {
+        "key": "D",
+        "text": "The garden centre is not liable, because the girl was a trespasser once she touched the plants.",
+        "explanation": "Incorrect. She was a lawful visitor; the sign did not clearly limit the area of her permission, and children attracted by an allurement are not readily treated as trespassers."
+      },
+      {
+        "key": "E",
+        "text": "The garden centre is likely to be liable, because an occupier must be prepared for children to be less careful than adults and the berries were an allurement.",
+        "explanation": "Correct. Under s 2(3)(a) OLA 1957 an occupier must be prepared for children to be less careful than adults. Attractive but dangerous objects are allurements (Glasgow Corporation v Taylor), and the garden centre knew of the danger."
+      }
+    ],
+    "correct": "E",
+    "explanation": "The common duty of care under OLA 1957 is tailored to the visitor: occupiers must anticipate that children will be less careful than adults.",
+    "references": [
+      "Occupiers' Liability Act 1957, ss 2(2), 2(3)(a), 2(4)(a)",
+      "Glasgow Corporation v Taylor [1922] 1 AC 44",
+      "Phipps v Rochester Corporation [1955] 1 QB 450"
+    ]
+  },
+  {
+    "id": "tort-004",
+    "subject": "tort",
+    "topic": "Vicarious liability – close connection",
+    "difficulty": "hard",
+    "scenario": "A customer at a petrol station kiosk asks the attendant, an employee, whether he can print some documents. The attendant responds with foul and abusive language and orders him to leave. The attendant then follows the customer onto the forecourt, tells him never to come back, and violently assaults him. The attendant's job was to serve customers and keep the kiosk in good order.",
+    "question": "Which of the following best describes whether the employer is vicariously liable for the assault?",
+    "options": [
+      {
+        "key": "A",
+        "text": "The employer is liable only if it was itself negligent in hiring the attendant.",
+        "explanation": "Incorrect. Vicarious liability is a form of strict liability that does not depend on fault by the employer."
+      },
+      {
+        "key": "B",
+        "text": "The employer is not liable, because the assault was a criminal act and employers are never vicariously liable for crimes.",
+        "explanation": "Incorrect. Employers can be vicariously liable for intentional and criminal wrongdoing (Lister v Hesley Hall)."
+      },
+      {
+        "key": "C",
+        "text": "The employer is liable, because there was a sufficiently close connection between the attendant's field of activities and the assault, which formed an unbroken sequence of events.",
+        "explanation": "Correct. On materially similar facts in Mohamud v WM Morrison Supermarkets, the Supreme Court held that interacting with customers was within the field of activities entrusted to the employee and the assault was an unbroken sequence of events, so it was just to hold the employer liable."
+      },
+      {
+        "key": "D",
+        "text": "The employer is not liable, because the assault took place outside the kiosk.",
+        "explanation": "Incorrect. The location is not decisive; the House of Lords and Supreme Court focus on the connection between the job and the wrongdoing."
+      },
+      {
+        "key": "E",
+        "text": "The employer is not liable, because the attendant was pursuing a personal vendetta.",
+        "explanation": "Incorrect. The 'personal vendetta' exception (WM Morrison v Various Claimants [2020]) applies where the employee acts to pursue a personal grudge unconnected to the employer's business; here the attendant purported to act in his role, ordering a customer away from the employer's premises."
+      }
+    ],
+    "correct": "C",
+    "explanation": "Vicarious liability requires (1) a relationship of employment or akin to employment and (2) a close connection between that relationship and the tort.",
+    "references": [
+      "Mohamud v WM Morrison Supermarkets plc [2016] UKSC 11",
+      "WM Morrison Supermarkets plc v Various Claimants [2020] UKSC 12",
+      "Lister v Hesley Hall Ltd [2001] UKHL 22"
+    ]
+  },
+  {
+    "id": "tort-005",
+    "subject": "tort",
+    "topic": "Defences – contributory negligence",
+    "difficulty": "easy",
+    "scenario": "A front-seat passenger is injured in a collision caused entirely by the negligent driving of another motorist. The passenger was not wearing a seatbelt. Medical evidence establishes that, had she been wearing a seatbelt, she would have suffered no injury at all.",
+    "question": "By how much are the passenger's damages most likely to be reduced?",
+    "options": [
+      {
+        "key": "A",
+        "text": "By 25%, because the injuries would have been avoided altogether if a seatbelt had been worn.",
+        "explanation": "Correct. Froom v Butcher sets guideline reductions of 25% where a seatbelt would have prevented the injury entirely and 15% where it would have made the injuries less severe."
+      },
+      {
+        "key": "B",
+        "text": "By 100%, because her failure to wear a seatbelt was the sole cause of her injuries.",
+        "explanation": "Incorrect. The defendant's negligence caused the collision; a 100% reduction is conceptually inappropriate where the defendant was at fault (Pitts v Hunt)."
+      },
+      {
+        "key": "C",
+        "text": "By 50%, because both parties contributed equally to the injuries.",
+        "explanation": "Incorrect. The courts apply the guideline percentages in Froom v Butcher rather than equal apportionment."
+      },
+      {
+        "key": "D",
+        "text": "By 15%, because a seatbelt would have reduced the severity of the injuries.",
+        "explanation": "Incorrect. 15% applies where the injuries would have been less severe; here they would have been avoided entirely."
+      },
+      {
+        "key": "E",
+        "text": "Not at all, because the passenger did not cause the collision.",
+        "explanation": "Incorrect. Contributory negligence focuses on the claimant's contribution to her damage, not to the accident (Law Reform (Contributory Negligence) Act 1945, s 1(1))."
+      }
+    ],
+    "correct": "A",
+    "explanation": "Damages are reduced to the extent the court thinks just and equitable having regard to the claimant's share in responsibility for the damage.",
+    "references": [
+      "Law Reform (Contributory Negligence) Act 1945, s 1(1)",
+      "Froom v Butcher [1976] QB 286",
+      "Pitts v Hunt [1991] 1 QB 24"
+    ]
+  }
+]

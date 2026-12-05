@@ -1,0 +1,247 @@
+[
+  {
+    "id": "business-001",
+    "subject": "business-law",
+    "topic": "Directors' duties – conflicts of interest",
+    "difficulty": "medium",
+    "scenario": "A director of a private limited company that develops residential property is approached, in her capacity as director, by a landowner offering a development site to the company. The board has previously decided that the company does not have the funds for new acquisitions. Without telling the board, the director buys the site personally through her own vehicle and makes a profit of £400,000. The company's articles are in the form of the Model Articles for private companies.",
+    "question": "Which of the following best describes the director's position?",
+    "options": [
+      {
+        "key": "A",
+        "text": "She has breached her duty under s 177 to declare an interest in a proposed transaction with the company.",
+        "explanation": "Incorrect. Section 177 applies to proposed transactions or arrangements with the company. The purchase was with a third-party landowner, so s 175 is the relevant duty."
+      },
+      {
+        "key": "B",
+        "text": "She has breached her duty to avoid conflicts of interest under s 175 Companies Act 2006 and is liable to account to the company for the profit.",
+        "explanation": "Correct. She exploited an opportunity that came to her as a director without authorisation. In a private company the independent directors could have authorised the conflict under s 175(5)(a), but she did not seek authorisation, so she must account for the profit."
+      },
+      {
+        "key": "C",
+        "text": "She has breached s 175, but the only remedy is her removal from office by ordinary resolution.",
+        "explanation": "Incorrect. The consequences of breach are the same as at common law/equity (s 178), including an account of profits; removal under s 168 is a separate shareholder power."
+      },
+      {
+        "key": "D",
+        "text": "She has not breached any duty, because the opportunity was offered to her personally.",
+        "explanation": "Incorrect. The scenario states it was offered to her in her capacity as director."
+      },
+      {
+        "key": "E",
+        "text": "She has not breached any duty, because the company could not have afforded to take up the opportunity.",
+        "explanation": "Incorrect. Under s 175(2) CA 2006 it is immaterial whether the company could take advantage of the opportunity (see also Regal (Hastings) v Gulliver; Bhullar v Bhullar)."
+      }
+    ],
+    "correct": "B",
+    "explanation": "A director must avoid situations in which she has a direct or indirect interest that conflicts with the company's interests, including the exploitation of property, information or opportunity, unless authorised.",
+    "references": [
+      "Companies Act 2006, ss 175, 177, 178",
+      "Regal (Hastings) Ltd v Gulliver [1967] 2 AC 134",
+      "Bhullar v Bhullar [2003] EWCA Civ 424"
+    ]
+  },
+  {
+    "id": "business-002",
+    "subject": "business-law",
+    "topic": "Shareholder decision-making – resolutions",
+    "difficulty": "easy",
+    "scenario": "The board of a private limited company proposes to amend the company's articles of association to introduce drag-along rights. A general meeting is properly convened. On a poll, shareholders holding 70% of the votes cast vote in favour and shareholders holding 30% vote against.",
+    "question": "Which of the following best describes the outcome?",
+    "options": [
+      {
+        "key": "A",
+        "text": "The resolution fails, because amending the articles requires unanimous shareholder approval.",
+        "explanation": "Incorrect. Unanimity is not required unless provisions for entrenchment apply (s 22)."
+      },
+      {
+        "key": "B",
+        "text": "The resolution is passed, but it must be confirmed by the court.",
+        "explanation": "Incorrect. Court confirmation is not required for an amendment of the articles; the resolution fails in any event."
+      },
+      {
+        "key": "C",
+        "text": "The resolution is passed, because a simple majority of votes was cast in favour.",
+        "explanation": "Incorrect. A simple majority is sufficient only for an ordinary resolution (s 282). Amending the articles requires a special resolution."
+      },
+      {
+        "key": "D",
+        "text": "The resolution is passed, because a two-thirds majority was obtained.",
+        "explanation": "Incorrect. There is no two-thirds threshold under the Companies Act 2006 for altering articles."
+      },
+      {
+        "key": "E",
+        "text": "The resolution fails, because amending the articles requires a special resolution passed by at least 75% of the votes cast.",
+        "explanation": "Correct. Under s 21 CA 2006 articles may be amended by special resolution, which requires a majority of not less than 75% (s 283)."
+      }
+    ],
+    "correct": "E",
+    "explanation": "Alteration of the articles requires a special resolution (75% of votes cast at a meeting, or 75% of eligible members on a written resolution).",
+    "references": [
+      "Companies Act 2006, ss 21, 22, 282, 283"
+    ]
+  },
+  {
+    "id": "business-003",
+    "subject": "business-law",
+    "topic": "Removal of directors",
+    "difficulty": "medium",
+    "scenario": "The majority shareholders of a private limited company wish to remove a director who is also a minority shareholder. To save time, they propose to circulate a written resolution to remove him, which they are confident will be signed by shareholders holding 80% of the voting rights.",
+    "question": "Which of the following best describes the correct procedure?",
+    "options": [
+      {
+        "key": "A",
+        "text": "The director cannot be removed while he remains a shareholder.",
+        "explanation": "Incorrect. Shareholding does not protect a director from removal, although weighted voting rights (Bushell v Faith) might in some cases."
+      },
+      {
+        "key": "B",
+        "text": "The written resolution will be effective if signed by holders of a simple majority of the total voting rights.",
+        "explanation": "Incorrect. A written resolution cannot be used to remove a director under s 168 before the end of his term (s 288(2)(a))."
+      },
+      {
+        "key": "C",
+        "text": "The director must be removed by an ordinary resolution at a general meeting, of which special notice of 28 days has been given to the company, and the director has the right to be heard.",
+        "explanation": "Correct. Section 168 requires an ordinary resolution at a meeting; special notice is required (ss 168(2), 312), and the director may make written representations and be heard at the meeting (s 169). A written resolution cannot be used (s 288(2)(a))."
+      },
+      {
+        "key": "D",
+        "text": "The written resolution will be effective only if signed by holders of 75% of the total voting rights.",
+        "explanation": "Incorrect. Removal requires an ordinary resolution at a meeting; the written resolution procedure is excluded regardless of the majority obtained."
+      },
+      {
+        "key": "E",
+        "text": "The director may be removed by board resolution, because the board appoints directors.",
+        "explanation": "Incorrect. Section 168 gives the power of removal to the shareholders. The board has no general power to remove a director unless the articles provide otherwise."
+      }
+    ],
+    "correct": "C",
+    "explanation": "Removal of a director under s 168 requires an ordinary resolution with special notice at a general meeting; the written resolution procedure is not available.",
+    "references": [
+      "Companies Act 2006, ss 168, 169, 288(2)(a), 312",
+      "Bushell v Faith [1970] AC 1099"
+    ]
+  },
+  {
+    "id": "business-004",
+    "subject": "business-law",
+    "topic": "Partnership – default rules",
+    "difficulty": "easy",
+    "scenario": "Three accountants set up in practice together, intending to make a profit. They have no written or oral agreement as to profit-sharing. One contributed £60,000 of capital and the other two contributed £20,000 each. In its first year the firm makes a net profit of £150,000.",
+    "question": "How will the profit be shared, in the absence of any agreement?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Equally: £50,000 each.",
+        "explanation": "Correct. Under s 24(1) Partnership Act 1890, subject to contrary agreement, partners are entitled to share equally in capital and profits."
+      },
+      {
+        "key": "B",
+        "text": "In proportion to their capital contributions: £90,000, £30,000 and £30,000.",
+        "explanation": "Incorrect. Capital contributions do not determine profit share unless the partners so agree."
+      },
+      {
+        "key": "C",
+        "text": "According to the hours each partner worked during the year.",
+        "explanation": "Incorrect. There is no default rule linking profit share to hours worked."
+      },
+      {
+        "key": "D",
+        "text": "Equally, but only after paying interest at 5% on capital contributions.",
+        "explanation": "Incorrect. Partners are not entitled to interest on capital before profits are ascertained (s 24(4)). Interest at 5% is payable only on advances beyond agreed capital (s 24(3))."
+      },
+      {
+        "key": "E",
+        "text": "The profit must be retained in the firm until the partners agree its distribution.",
+        "explanation": "Incorrect. The Act provides a default rule precisely to avoid such deadlock."
+      }
+    ],
+    "correct": "A",
+    "explanation": "The Partnership Act 1890 implies default terms in the absence of agreement, including equal sharing of capital and profits.",
+    "references": [
+      "Partnership Act 1890, ss 1, 24(1), 24(3), 24(4)"
+    ]
+  },
+  {
+    "id": "business-005",
+    "subject": "business-law",
+    "topic": "Corporate insolvency – wrongful trading",
+    "difficulty": "hard",
+    "scenario": "The sole director of a private limited company realised in January that, owing to the loss of its main customer, there was no reasonable prospect that the company would avoid going into insolvent liquidation. He nevertheless continued to trade and to take on new credit from suppliers until September, when the company entered insolvent liquidation. Creditor losses increased by £250,000 in that period. He did not act dishonestly.",
+    "question": "Which of the following best describes the director's potential liability?",
+    "options": [
+      {
+        "key": "A",
+        "text": "He is liable for fraudulent trading under s 213 Insolvency Act 1986.",
+        "explanation": "Incorrect. Fraudulent trading requires an intent to defraud creditors, which is absent as he did not act dishonestly."
+      },
+      {
+        "key": "B",
+        "text": "He is automatically disqualified as a director for 15 years.",
+        "explanation": "Incorrect. Disqualification under the Company Directors Disqualification Act 1986 is not automatic; the maximum period is 15 years."
+      },
+      {
+        "key": "C",
+        "text": "The creditors may each sue him directly for their unpaid debts.",
+        "explanation": "Incorrect. A s 214 claim is brought by the liquidator (or administrator under s 246ZB) for the benefit of the general body of creditors."
+      },
+      {
+        "key": "D",
+        "text": "The court may, on the liquidator's application, order him to contribute to the company's assets for wrongful trading under s 214 Insolvency Act 1986, unless he took every step to minimise potential loss to creditors.",
+        "explanation": "Correct. Section 214 applies where a director knew or ought to have concluded that there was no reasonable prospect of avoiding insolvent liquidation and failed to take every step to minimise loss to creditors. Contribution is typically measured by the increase in net deficiency."
+      },
+      {
+        "key": "E",
+        "text": "He has no personal liability, because the company has separate legal personality and limited liability.",
+        "explanation": "Incorrect. Salomon v Salomon is subject to statutory exceptions, including wrongful trading under s 214 IA 1986."
+      }
+    ],
+    "correct": "D",
+    "explanation": "Wrongful trading exposes directors to a contribution order where they continued trading after the point of no return without taking every step to minimise creditor losses.",
+    "references": [
+      "Insolvency Act 1986, ss 213, 214, 246ZB",
+      "Salomon v A Salomon & Co Ltd [1897] AC 22",
+      "Company Directors Disqualification Act 1986"
+    ]
+  },
+  {
+    "id": "business-006",
+    "subject": "business-law",
+    "topic": "Share capital – allotment and pre-emption",
+    "difficulty": "hard",
+    "scenario": "A private limited company incorporated in 2020 with Model Articles has only one class of ordinary shares. The directors wish to allot 10,000 new ordinary shares for cash to a new investor who is not an existing shareholder. The articles contain no restriction on allotment and there has been no resolution concerning pre-emption rights.",
+    "question": "Which of the following best describes what is required for the allotment to the investor to proceed?",
+    "options": [
+      {
+        "key": "A",
+        "text": "The allotment requires a special resolution to increase the company's authorised share capital.",
+        "explanation": "Incorrect. Authorised share capital was abolished by the Companies Act 2006 for companies incorporated after 1 October 2009."
+      },
+      {
+        "key": "B",
+        "text": "The directors have authority to allot under s 550, but the shares must first be offered to existing shareholders pro rata under s 561 unless pre-emption rights are disapplied by special resolution.",
+        "explanation": "Correct. The allotment is of equity securities for cash, so s 561 requires a pro rata offer to existing shareholders. Under s 569 a private company with one class of shares may disapply pre-emption rights by special resolution (or by its articles)."
+      },
+      {
+        "key": "C",
+        "text": "The allotment requires the approval of the Registrar of Companies before it can take effect.",
+        "explanation": "Incorrect. The company must file a return of allotment (form SH01) within one month (s 555) but no prior approval is needed."
+      },
+      {
+        "key": "D",
+        "text": "The directors need shareholder authority by ordinary resolution under s 551 and nothing more.",
+        "explanation": "Incorrect. For a private company with a single class of shares, directors already have authority under s 550 unless the articles prohibit it. The issue is pre-emption rights."
+      },
+      {
+        "key": "E",
+        "text": "Nothing is required, because the directors have authority under s 550 and pre-emption rights do not apply to private companies.",
+        "explanation": "Incorrect. Statutory pre-emption rights under s 561 apply to private companies unless excluded or disapplied."
+      }
+    ],
+    "correct": "B",
+    "explanation": "Allotment involves two separate questions: directors' authority (ss 549–551) and statutory pre-emption rights (ss 561–573).",
+    "references": [
+      "Companies Act 2006, ss 549, 550, 551, 555, 561, 569"
+    ]
+  }
+]

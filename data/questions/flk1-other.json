@@ -1,0 +1,246 @@
+[
+  {
+    "id": "dispute-001",
+    "subject": "dispute-resolution",
+    "topic": "Limitation",
+    "difficulty": "easy",
+    "scenario": "A supplier delivered defective components to a manufacturer on 1 March 2019, in breach of contract. The manufacturer discovered the defects on 1 May 2019. The manufacturer's claim form for damages for breach of contract is issued on 15 April 2025. The contract was not made by deed.",
+    "question": "Which of the following best describes whether the claim is time-barred?",
+    "options": [
+      {
+        "key": "A",
+        "text": "The claim is time-barred, because the limitation period for contract claims is three years.",
+        "explanation": "Incorrect. Three years applies to personal injury claims (s 11 LA 1980)."
+      },
+      {
+        "key": "B",
+        "text": "The claim is in time, because limitation is only relevant if the court raises it of its own motion.",
+        "explanation": "Incorrect. Limitation is a defence which must be raised by the defendant, but here the facts show it would succeed."
+      },
+      {
+        "key": "C",
+        "text": "The claim is time-barred, because the six-year limitation period ran from the date of breach and expired on 1 March 2025.",
+        "explanation": "Correct. Under s 5 Limitation Act 1980 an action in simple contract cannot be brought after six years from the date on which the cause of action accrued, which is the date of breach."
+      },
+      {
+        "key": "D",
+        "text": "The claim is in time, because time runs from the date the defects were discovered.",
+        "explanation": "Incorrect. In contract, time runs from the date of breach, not discovery. Section 14A LA 1980 (latent damage) applies only to negligence claims, not contract claims."
+      },
+      {
+        "key": "E",
+        "text": "The claim is in time, because the limitation period for contract claims is 12 years.",
+        "explanation": "Incorrect. Twelve years applies to contracts made by deed (s 8 LA 1980)."
+      }
+    ],
+    "correct": "C",
+    "explanation": "Simple contract claims are subject to a six-year limitation period running from breach.",
+    "references": [
+      "Limitation Act 1980, ss 2, 5, 8, 11, 14A"
+    ]
+  },
+  {
+    "id": "dispute-002",
+    "subject": "dispute-resolution",
+    "topic": "Part 36 offers",
+    "difficulty": "hard",
+    "scenario": "In a claim for £200,000 for breach of contract, the claimant makes a valid Part 36 offer to accept £150,000. The defendant does not accept the offer within the relevant period. At trial the claimant obtains judgment for £170,000.",
+    "question": "Which of the following best describes the consequences, unless the court considers it unjust?",
+    "options": [
+      {
+        "key": "A",
+        "text": "The claimant is entitled to interest on the sum awarded at up to 10% above base rate, costs on the indemnity basis with interest, and an additional amount of 10% of the damages awarded.",
+        "explanation": "Correct. Under CPR 36.17(4) the court will order enhanced interest on damages (up to 10% above base rate) and on costs, indemnity costs from the end of the relevant period, and an additional amount (10% of the first £500,000 awarded)."
+      },
+      {
+        "key": "B",
+        "text": "There are no consequences, because Part 36 offers can only be made by defendants.",
+        "explanation": "Incorrect. Part 36 offers may be made by either party (CPR 36.5)."
+      },
+      {
+        "key": "C",
+        "text": "The claimant receives its costs on the standard basis only, as in any successful claim.",
+        "explanation": "Incorrect. Where a claimant obtains a judgment at least as advantageous as its own Part 36 offer, enhanced consequences follow under CPR 36.17(4)."
+      },
+      {
+        "key": "D",
+        "text": "The defendant is entitled to its costs from the end of the relevant period.",
+        "explanation": "Incorrect. That consequence applies where a claimant fails to beat a defendant's Part 36 offer (CPR 36.17(3))."
+      },
+      {
+        "key": "E",
+        "text": "The judgment is reduced to £150,000, the amount of the offer.",
+        "explanation": "Incorrect. Part 36 affects costs and interest; it does not reduce the damages awarded."
+      }
+    ],
+    "correct": "A",
+    "explanation": "A claimant who matches or beats its own Part 36 offer at trial obtains the enhanced consequences of CPR 36.17(4).",
+    "references": [
+      "CPR 36.5, 36.17(3), 36.17(4)"
+    ]
+  },
+  {
+    "id": "ethics-001",
+    "subject": "ethics",
+    "topic": "Conflict of interest – own client conflicts",
+    "difficulty": "medium",
+    "scenario": "A sole practitioner is instructed by a seller of a residential property. The buyer, who is a long-standing client of the solicitor, asks the solicitor to act for her too, saying it will save time and money. The price and several terms of the contract are still being negotiated.",
+    "question": "Which of the following best describes whether the solicitor can act for both parties?",
+    "options": [
+      {
+        "key": "A",
+        "text": "The solicitor can act for both, provided both clients give informed consent in writing.",
+        "explanation": "Incorrect. Consent alone is insufficient; paragraph 6.2 of the SRA Code requires one of the two exceptions to apply as well."
+      },
+      {
+        "key": "B",
+        "text": "The solicitor can act for both, because the clients have a substantially common interest in completing the sale.",
+        "explanation": "Incorrect. A 'substantially common interest' means a clear common purpose and strong consensus on how it is to be achieved. Buyer and seller who are still negotiating price have opposing interests."
+      },
+      {
+        "key": "C",
+        "text": "The solicitor can act for both, because the buyer is a long-standing client.",
+        "explanation": "Incorrect. The length of the client relationship does not affect the conflict rules."
+      },
+      {
+        "key": "D",
+        "text": "The solicitor cannot act for both, because there is a conflict of interest and neither exception in paragraph 6.2 of the SRA Code of Conduct for Solicitors applies.",
+        "explanation": "Correct. A solicitor must not act where there is a conflict or significant risk of conflict between two clients, unless the clients have a substantially common interest or are competing for the same objective, and all the conditions in para 6.2 are met. Neither exception applies to a buyer and seller negotiating terms."
+      },
+      {
+        "key": "E",
+        "text": "The solicitor can act for both, provided a different fee-earner in the firm handles each side.",
+        "explanation": "Incorrect. Information barriers cannot cure a conflict of interest between two current clients in the same matter; and a sole practitioner cannot separate fee-earners in any event."
+      }
+    ],
+    "correct": "D",
+    "explanation": "Acting for two clients whose interests conflict is permitted only where a para 6.2 exception applies, with informed written consent, effective safeguards and a reasonable belief that acting is in their best interests.",
+    "references": [
+      "SRA Code of Conduct for Solicitors, RELs and RFLs, paras 6.2(a), 6.2(b)"
+    ]
+  },
+  {
+    "id": "ethics-002",
+    "subject": "ethics",
+    "topic": "Confidentiality – acting against a former client",
+    "difficulty": "hard",
+    "scenario": "A firm acted for a company in a dispute two years ago and obtained detailed confidential information about its finances. A new client now asks the firm to bring proceedings against that company, and the confidential financial information would be material to the new matter. The former client has not been asked for consent.",
+    "question": "Which of the following best describes whether the firm may act for the new client?",
+    "options": [
+      {
+        "key": "A",
+        "text": "The firm may act, and must disclose the confidential information to the new client under its duty of disclosure.",
+        "explanation": "Incorrect. The duty to disclose material information (para 6.4) does not apply where disclosure would breach a duty of confidentiality owed to another client (para 6.4(b))."
+      },
+      {
+        "key": "B",
+        "text": "The firm must not act, unless effective measures have been taken which result in there being no real risk of disclosure, or the former client has given informed consent.",
+        "explanation": "Correct. Under para 6.5 SRA Code, a firm must not act for a client whose interest is adverse to a former client for whom it holds material confidential information, unless effective measures mean there is no real risk of disclosure, or the former client gives informed consent, given or evidenced in writing (Prince Jefri Bolkiah v KPMG)."
+      },
+      {
+        "key": "C",
+        "text": "The firm may act if the partner who acted in the earlier matter has since left the firm.",
+        "explanation": "Incorrect. The confidential information is held by the firm; the departure of an individual is not of itself an effective measure."
+      },
+      {
+        "key": "D",
+        "text": "The firm may act if the new client agrees in writing not to ask about the former client.",
+        "explanation": "Incorrect. The consent that matters is that of the former client whose information is at risk."
+      },
+      {
+        "key": "E",
+        "text": "The firm may act, because the duty of confidentiality ends when the retainer ends.",
+        "explanation": "Incorrect. The duty of confidentiality continues after the retainer has ended (para 6.3 SRA Code)."
+      }
+    ],
+    "correct": "B",
+    "explanation": "Confidentiality survives the retainer. Acting against a former client where material confidential information is held requires effective safeguards or the former client's informed consent.",
+    "references": [
+      "SRA Code of Conduct for Solicitors, paras 6.3, 6.4, 6.5",
+      "Prince Jefri Bolkiah v KPMG [1999] 2 AC 222"
+    ]
+  },
+  {
+    "id": "legal-system-001",
+    "subject": "legal-system",
+    "topic": "Precedent – Court of Appeal",
+    "difficulty": "medium",
+    "scenario": "The Civil Division of the Court of Appeal is hearing an appeal. Counsel for the appellant argues that a previous decision of the Court of Appeal, which is directly on point, was decided without reference to a binding statutory provision that would have produced a different result.",
+    "question": "Which of the following best describes whether the Court of Appeal may depart from its previous decision?",
+    "options": [
+      {
+        "key": "A",
+        "text": "It may not depart; only the Supreme Court can overrule the previous decision.",
+        "explanation": "Incorrect. The per incuriam exception allows the Court of Appeal itself to decline to follow its previous decision."
+      },
+      {
+        "key": "B",
+        "text": "It may depart only if the parties consent.",
+        "explanation": "Incorrect. Party consent is irrelevant to the operation of the doctrine of precedent."
+      },
+      {
+        "key": "C",
+        "text": "It may not depart, because the Court of Appeal is always bound by its own previous decisions.",
+        "explanation": "Incorrect. Young v Bristol Aeroplane recognised exceptions to the general rule."
+      },
+      {
+        "key": "D",
+        "text": "It may depart whenever it considers the previous decision to be wrong, using the Practice Statement 1966.",
+        "explanation": "Incorrect. The 1966 Practice Statement applied to the House of Lords (now the Supreme Court), not the Court of Appeal."
+      },
+      {
+        "key": "E",
+        "text": "It may depart, because the previous decision was given per incuriam, in ignorance of a binding statutory provision.",
+        "explanation": "Correct. Under Young v Bristol Aeroplane Co, the Court of Appeal may depart from its own previous decision where (1) there are two conflicting previous decisions, (2) the decision is inconsistent with a later House of Lords/Supreme Court decision, or (3) the decision was given per incuriam."
+      }
+    ],
+    "correct": "E",
+    "explanation": "The Civil Division of the Court of Appeal is bound by its own decisions subject to the three Young v Bristol Aeroplane exceptions.",
+    "references": [
+      "Young v Bristol Aeroplane Co Ltd [1944] KB 718",
+      "Practice Statement (Judicial Precedent) [1966] 1 WLR 1234"
+    ]
+  },
+  {
+    "id": "constitutional-001",
+    "subject": "constitutional-admin",
+    "topic": "Judicial review – procedure",
+    "difficulty": "medium",
+    "scenario": "A local authority decided on 1 February to close a day centre for disabled adults. A user of the centre wishes to challenge the decision on the ground that the authority failed to consult, as it had promised to do. The challenge does not concern planning or procurement.",
+    "question": "Within what time must the claim form for judicial review be filed?",
+    "options": [
+      {
+        "key": "A",
+        "text": "There is no time limit, because judicial review concerns the rule of law.",
+        "explanation": "Incorrect. Strict time limits apply to protect good administration."
+      },
+      {
+        "key": "B",
+        "text": "Within six years of the decision.",
+        "explanation": "Incorrect. Six years is the ordinary limitation period for contract and tort, not judicial review."
+      },
+      {
+        "key": "C",
+        "text": "Promptly, and in any event not later than three months after the grounds to make the claim first arose.",
+        "explanation": "Correct. Under CPR 54.5(1) the claim form must be filed promptly and in any event not later than three months after the grounds first arose. The parties cannot extend this by agreement (CPR 54.5(2))."
+      },
+      {
+        "key": "D",
+        "text": "Within six weeks of the decision.",
+        "explanation": "Incorrect. Six weeks applies to planning decisions (CPR 54.5(5))."
+      },
+      {
+        "key": "E",
+        "text": "Within 30 days of the decision.",
+        "explanation": "Incorrect. 30 days applies to certain public procurement decisions (CPR 54.5(6))."
+      }
+    ],
+    "correct": "C",
+    "explanation": "Judicial review claims must be brought promptly and in any event within three months of the grounds arising. A failure to honour a promise to consult may engage legitimate expectation and procedural impropriety.",
+    "references": [
+      "CPR 54.5",
+      "Senior Courts Act 1981, s 31",
+      "R v North and East Devon HA, ex p Coughlan [2001] QB 213"
+    ]
+  }
+]

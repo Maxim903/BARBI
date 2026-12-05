@@ -1,0 +1,215 @@
+[
+  {
+    "id": "criminal-001",
+    "subject": "criminal-law",
+    "topic": "Murder – oblique intention",
+    "difficulty": "medium",
+    "scenario": "A man sets fire to his own house at 2 am, intending to claim on his insurance policy. He knows that his elderly lodger is asleep in an upstairs bedroom. He does not want the lodger to be harmed and hopes that she will escape. The lodger dies of smoke inhalation. The man is charged with murder.",
+    "question": "Which of the following best describes how the jury should be directed on intention?",
+    "options": [
+      {
+        "key": "A",
+        "text": "The jury may not find intention because the man's purpose was to defraud his insurers, not to cause harm.",
+        "explanation": "Incorrect. Intention is not limited to direct intent (purpose); oblique intention may be found."
+      },
+      {
+        "key": "B",
+        "text": "The jury must find intention if the man foresaw death as highly probable.",
+        "explanation": "Incorrect. Foresight of a high probability is evidence from which intention may be inferred, but the threshold is virtual certainty, and the jury is never obliged to find intention."
+      },
+      {
+        "key": "C",
+        "text": "The jury may find intention if death or serious bodily harm was a virtual certainty as a result of the man's actions and he appreciated that this was the case.",
+        "explanation": "Correct. This is the Woollin direction for oblique intention. Satisfaction of both limbs entitles, but does not oblige, the jury to find intention (R v Matthews and Alleyne)."
+      },
+      {
+        "key": "D",
+        "text": "The jury should convict of murder if the man was reckless as to whether the lodger died.",
+        "explanation": "Incorrect. Recklessness is insufficient for murder, which requires intention to kill or to cause grievous bodily harm."
+      },
+      {
+        "key": "E",
+        "text": "The jury must convict of murder if death or serious injury was a natural consequence of the man's actions.",
+        "explanation": "Incorrect. 'Natural consequence' was rejected as a sufficient test in R v Moloney and R v Hancock and Shankland."
+      }
+    ],
+    "correct": "C",
+    "explanation": "Where the defendant's purpose was not to kill or cause GBH, the jury may find intention only if the result was a virtual certainty and the defendant appreciated that.",
+    "references": [
+      "R v Woollin [1999] 1 AC 82",
+      "R v Matthews and Alleyne [2003] EWCA Crim 192",
+      "R v Moloney [1985] AC 905",
+      "R v Hancock and Shankland [1986] AC 455"
+    ]
+  },
+  {
+    "id": "criminal-002",
+    "subject": "criminal-law",
+    "topic": "Theft – dishonesty",
+    "difficulty": "medium",
+    "scenario": "A cleaner at an office finds a £50 note on the floor near a desk. She keeps it, believing that in her line of work it is generally accepted that cleaners may keep small sums found on the floor. She knows that the money probably belongs to someone in the office and that the owner could easily be identified by asking. She is charged with theft.",
+    "question": "Which of the following best describes the test the court will apply to determine whether she was dishonest?",
+    "options": [
+      {
+        "key": "A",
+        "text": "First ascertain the actual state of her knowledge or belief as to the facts, then decide whether her conduct was dishonest by the objective standards of ordinary decent people.",
+        "explanation": "Correct. This is the Ivey test, confirmed as binding in criminal law by R v Barton and Booth. Note also s 2(1)(c) Theft Act 1968: she is not dishonest if she believed the owner could not be discovered by taking reasonable steps — but she knew the owner could easily be found."
+      },
+      {
+        "key": "B",
+        "text": "Whether she believed she had a legal right to deprive the owner, which is the only test of dishonesty in the Theft Act 1968.",
+        "explanation": "Incorrect. Section 2(1)(a) is one of three situations in which a defendant is not dishonest; it is not a comprehensive test."
+      },
+      {
+        "key": "C",
+        "text": "Whether the prosecution can prove she intended to sell or spend the money.",
+        "explanation": "Incorrect. That goes to intention to permanently deprive, not dishonesty."
+      },
+      {
+        "key": "D",
+        "text": "Whether she believed that what she did was honest; if she genuinely did, she cannot be dishonest.",
+        "explanation": "Incorrect. A defendant's own standards of honesty are irrelevant (Ivey v Genting). Her belief about the facts matters, but not her view of whether her conduct was honest."
+      },
+      {
+        "key": "E",
+        "text": "Whether her conduct was dishonest by the standards of ordinary decent people and, if so, whether she realised that ordinary decent people would regard it as dishonest.",
+        "explanation": "Incorrect. This is the two-stage test in R v Ghosh, whose second subjective limb was disapproved in Ivey v Genting Casinos and abandoned in R v Barton and Booth."
+      }
+    ],
+    "correct": "A",
+    "explanation": "Dishonesty is assessed objectively, by reference to the standards of ordinary decent people, applied to the defendant's actual knowledge or belief as to the facts, subject to s 2 Theft Act 1968.",
+    "references": [
+      "Theft Act 1968, ss 1, 2",
+      "Ivey v Genting Casinos (UK) Ltd [2017] UKSC 67",
+      "R v Barton and Booth [2020] EWCA Crim 575"
+    ]
+  },
+  {
+    "id": "criminal-003",
+    "subject": "criminal-law",
+    "topic": "Defences – self-defence",
+    "difficulty": "hard",
+    "scenario": "Late at night a sober man sees a stranger running towards him holding something shiny, which he genuinely believes is a knife. In fact it is a mobile phone; the stranger is running to ask for help. The man punches the stranger once, causing a broken jaw. The man is charged with inflicting grievous bodily harm.",
+    "question": "Which of the following best describes the man's position?",
+    "options": [
+      {
+        "key": "A",
+        "text": "He has a complete defence of duress of circumstances.",
+        "explanation": "Incorrect. Duress involves committing a crime against an innocent third party to avoid a threat; where force is used against the perceived aggressor, self-defence is the relevant defence."
+      },
+      {
+        "key": "B",
+        "text": "He cannot rely on self-defence because there was no actual threat.",
+        "explanation": "Incorrect. A defendant may rely on a genuinely held mistaken belief in the need for force (R v Gladstone Williams; s 76(4) CJIA 2008)."
+      },
+      {
+        "key": "C",
+        "text": "He can rely on self-defence only if his mistaken belief was reasonable.",
+        "explanation": "Incorrect. The belief need only be genuinely held; its reasonableness is merely evidence relevant to whether it was genuinely held (s 76(4))."
+      },
+      {
+        "key": "D",
+        "text": "He can rely on self-defence if he genuinely believed force was necessary and the force used was reasonable in the circumstances as he believed them to be.",
+        "explanation": "Correct. Under s 76 CJIA 2008 the question of necessity is judged on the facts as the defendant genuinely believed them, and the degree of force must be reasonable in those circumstances (objective test). Force that is disproportionate is not reasonable (s 76(6))."
+      },
+      {
+        "key": "E",
+        "text": "He can rely on self-defence even if the force was grossly disproportionate, because this was a householder case.",
+        "explanation": "Incorrect. The householder provisions (s 76(5A)) apply only to a defendant in or partly in a building that is a dwelling; this incident took place in the street."
+      }
+    ],
+    "correct": "D",
+    "explanation": "Self-defence has a subjective element (the defendant's genuine belief in the circumstances) and an objective element (reasonable force in those circumstances). A mistaken belief induced by voluntary intoxication cannot be relied on (s 76(5)).",
+    "references": [
+      "Criminal Justice and Immigration Act 2008, s 76",
+      "R v Gladstone Williams (1984) 78 Cr App R 276",
+      "Beckford v R [1988] AC 130"
+    ]
+  },
+  {
+    "id": "criminal-004",
+    "subject": "criminal-law",
+    "topic": "Criminal practice – allocation",
+    "difficulty": "easy",
+    "scenario": "A client, aged 35 with no previous convictions, is charged with theft of goods worth £800 from a department store. At the plea before venue hearing in the magistrates' court he indicates a plea of not guilty. The magistrates consider the case and decide that it is suitable for summary trial.",
+    "question": "Which of the following best describes the client's position?",
+    "options": [
+      {
+        "key": "A",
+        "text": "The client must be tried in the magistrates' court because the magistrates have accepted jurisdiction.",
+        "explanation": "Incorrect. For an either-way offence, a defendant retains the right to elect Crown Court trial even after the magistrates accept jurisdiction."
+      },
+      {
+        "key": "B",
+        "text": "The client may elect trial by jury in the Crown Court, having been told that he may be committed for sentence if convicted summarily.",
+        "explanation": "Correct. Theft is an either-way offence (s 7 Theft Act 1968; note low-value shoplifting under £200 is summary-only for this purpose, s 22A MCA 1980). Where magistrates accept jurisdiction, the defendant is put to his election and may choose Crown Court trial (ss 19–20 MCA 1980)."
+      },
+      {
+        "key": "C",
+        "text": "The case must be sent to the Crown Court because theft is an indictable-only offence.",
+        "explanation": "Incorrect. Theft is triable either way."
+      },
+      {
+        "key": "D",
+        "text": "The client may elect Crown Court trial only if the value of the goods exceeds £5,000.",
+        "explanation": "Incorrect. The £5,000 threshold relates to criminal damage, which is treated as summary-only below that value."
+      },
+      {
+        "key": "E",
+        "text": "The magistrates will sentence the client immediately because he did not indicate a guilty plea.",
+        "explanation": "Incorrect. A not guilty indication leads to the allocation decision, not sentence."
+      }
+    ],
+    "correct": "B",
+    "explanation": "For an either-way offence where the defendant indicates not guilty, magistrates decide allocation; if they accept jurisdiction, the defendant may still elect jury trial.",
+    "references": [
+      "Magistrates' Courts Act 1980, ss 17A, 19, 20, 22A",
+      "Theft Act 1968, s 7",
+      "Sentencing Council Allocation Guideline"
+    ]
+  },
+  {
+    "id": "criminal-005",
+    "subject": "criminal-law",
+    "topic": "Evidence – adverse inferences from silence",
+    "difficulty": "hard",
+    "scenario": "A suspect is interviewed under caution at the police station about an assault. On his solicitor's advice, because the police had given very limited disclosure, he answers 'no comment' to all questions. At trial he gives evidence that he was acting in self-defence, a fact he could reasonably have mentioned in interview.",
+    "question": "Which of the following best describes whether the jury may draw an adverse inference?",
+    "options": [
+      {
+        "key": "A",
+        "text": "An inference must be drawn, because the defendant failed to mention a fact later relied on.",
+        "explanation": "Incorrect. Section 34 CJPOA 1994 permits, but never requires, the drawing of such inferences as appear proper."
+      },
+      {
+        "key": "B",
+        "text": "No inference may be drawn, because silence can never be used as evidence of guilt in England and Wales.",
+        "explanation": "Incorrect. Sections 34–37 CJPOA 1994 permit adverse inferences in defined circumstances."
+      },
+      {
+        "key": "C",
+        "text": "An inference may be drawn, and on that basis alone the jury may convict.",
+        "explanation": "Incorrect. A person cannot be convicted solely on an inference drawn from silence (s 38(3) CJPOA 1994)."
+      },
+      {
+        "key": "D",
+        "text": "No inference may be drawn, because a suspect who remains silent on legal advice is automatically protected.",
+        "explanation": "Incorrect. Legal advice to remain silent does not of itself prevent an inference (R v Condron; R v Beckles)."
+      },
+      {
+        "key": "E",
+        "text": "The jury may draw such inferences as appear proper under s 34 Criminal Justice and Public Order Act 1994, but must consider whether the defendant genuinely and reasonably relied on his solicitor's advice.",
+        "explanation": "Correct. The jury should be directed that an inference may be drawn only if the only sensible explanation for the silence is that he had no answer, or none that would stand up to scrutiny. Genuine and reasonable reliance on legal advice may lead the jury not to draw an inference (R v Beckles; R v Hoare and Pierce)."
+      }
+    ],
+    "correct": "E",
+    "explanation": "Adverse inferences are permissive, cannot alone found a conviction, and require careful direction where silence was on legal advice.",
+    "references": [
+      "Criminal Justice and Public Order Act 1994, ss 34, 38(3)",
+      "R v Condron [1997] 1 WLR 827",
+      "R v Beckles [2004] EWCA Crim 2766",
+      "R v Hoare and Pierce [2004] EWCA Crim 784",
+      "R v Argent [1997] 2 Cr App R 27"
+    ]
+  }
+]

@@ -1,0 +1,213 @@
+[
+  {
+    "id": "land-001",
+    "subject": "land-law",
+    "topic": "Easements – implied grant",
+    "difficulty": "medium",
+    "scenario": "A landowner owns two adjoining freehold plots, a house and a field. For years she has used a well-defined gravel track across the field to reach the back of the house, where the garage is located. She sells the house, keeping the field. The transfer says nothing about any right of way over the track. The buyer of the house claims a right to use the track.",
+    "question": "Which of the following best describes the buyer's most likely position?",
+    "options": [
+      {
+        "key": "A",
+        "text": "The buyer has a right of way by prescription because the track has been used for many years.",
+        "explanation": "Incorrect. The previous use was by the common owner of both plots; a person cannot acquire an easement over her own land, so prescription is not available."
+      },
+      {
+        "key": "B",
+        "text": "The buyer has a mere licence, which the seller can revoke at any time.",
+        "explanation": "Incorrect. The requirements for an implied legal easement are satisfied."
+      },
+      {
+        "key": "C",
+        "text": "The buyer has no right of way, because easements must be expressly granted in the transfer.",
+        "explanation": "Incorrect. Easements may be implied, for example by necessity, common intention, under Wheeldon v Burrows or s 62 LPA 1925."
+      },
+      {
+        "key": "D",
+        "text": "The buyer has a right of way implied under the rule in Wheeldon v Burrows, as the track was a continuous and apparent quasi-easement necessary for the reasonable enjoyment of the house and in use at the time of the sale.",
+        "explanation": "Correct. On the sale of part, the buyer acquires quasi-easements that were continuous and apparent, necessary for the reasonable enjoyment of the land sold and used by the seller at the time of transfer."
+      },
+      {
+        "key": "E",
+        "text": "The buyer has a right of way by necessity only, because the house would otherwise be landlocked.",
+        "explanation": "Incorrect. Necessity applies only where land cannot be used at all without the easement. Nothing suggests the house has no other access."
+      }
+    ],
+    "correct": "D",
+    "explanation": "Wheeldon v Burrows converts quasi-easements into easements on a sale of part of land where they are continuous and apparent, necessary for reasonable enjoyment and in use at the time of the grant.",
+    "references": [
+      "Wheeldon v Burrows (1879) 12 Ch D 31",
+      "Re Ellenborough Park [1956] Ch 131",
+      "Law of Property Act 1925, s 62"
+    ]
+  },
+  {
+    "id": "land-002",
+    "subject": "land-law",
+    "topic": "Freehold covenants – passing of the burden",
+    "difficulty": "medium",
+    "scenario": "In 2015 a seller sold part of her garden to a buyer. In the transfer the buyer covenanted, for himself and his successors in title, (1) not to use the land other than as a single private dwelling, and (2) to maintain the boundary fence in good repair. The covenants were protected by entry of a notice on the register. In 2024 the buyer sold the land to a successor, who has started running a car repair business and is allowing the fence to collapse.",
+    "question": "Which of the following best describes which covenants the seller can enforce against the successor?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Both covenants, because the successor has notice of them on the register.",
+        "explanation": "Incorrect. Registration protects the priority of an interest capable of binding; it cannot make a positive burden run."
+      },
+      {
+        "key": "B",
+        "text": "The restrictive covenant against business use only, because the burden of a restrictive covenant can run in equity if properly protected, but the burden of a positive covenant does not run.",
+        "explanation": "Correct. Under Tulk v Moxhay the burden of a restrictive covenant which touches and concerns the land, was intended to run and benefits retained land can bind successors in equity if protected by notice. The burden of a positive covenant does not run at law or in equity (Austerberry; Rhone v Stephens)."
+      },
+      {
+        "key": "C",
+        "text": "Both covenants, because they were expressed to bind successors in title.",
+        "explanation": "Incorrect. Words purporting to bind successors (and s 79 LPA 1925) do not make the burden of a positive covenant run (Rhone v Stephens)."
+      },
+      {
+        "key": "D",
+        "text": "Neither covenant, because the burden of a covenant never runs with freehold land.",
+        "explanation": "Incorrect. The burden of a restrictive covenant can run in equity under Tulk v Moxhay."
+      },
+      {
+        "key": "E",
+        "text": "The covenant to maintain the fence only, because it is a positive obligation.",
+        "explanation": "Incorrect. This reverses the rule: positive burdens do not run."
+      }
+    ],
+    "correct": "B",
+    "explanation": "Only the burden of restrictive covenants can pass to successors in equity; positive covenants require indirect methods such as chains of indemnity covenants or the rule in Halsall v Brizell.",
+    "references": [
+      "Tulk v Moxhay (1848) 2 Ph 774",
+      "Austerberry v Oldham Corporation (1885) 29 Ch D 750",
+      "Rhone v Stephens [1994] 2 AC 310",
+      "Halsall v Brizell [1957] Ch 169"
+    ]
+  },
+  {
+    "id": "land-003",
+    "subject": "land-law",
+    "topic": "Registered land – overriding interests",
+    "difficulty": "hard",
+    "scenario": "A husband is the sole registered proprietor of the family home. His wife contributed 40% of the purchase price, and she lives in the property with him. Without her knowledge, he charges the property to a bank to secure a business loan. The bank's surveyor did not inspect the property or make enquiries of occupiers. The husband defaults and the bank seeks possession.",
+    "question": "Which of the following best describes whether the wife's interest binds the bank?",
+    "options": [
+      {
+        "key": "A",
+        "text": "The wife's interest does not bind the bank, because it was not protected by a notice or restriction on the register.",
+        "explanation": "Incorrect. An unregistered interest can override a registered disposition under Sch 3 para 2 LRA 2002 if the holder is in actual occupation."
+      },
+      {
+        "key": "B",
+        "text": "The wife's interest has been overreached, because the bank paid the loan money to a trustee.",
+        "explanation": "Incorrect. Overreaching requires capital money to be paid to at least two trustees or a trust corporation (ss 2 and 27 LPA 1925; City of London BS v Flegg). Payment to a sole trustee does not overreach."
+      },
+      {
+        "key": "C",
+        "text": "The wife's interest binds the bank only if she had registered a unilateral notice before the charge was created.",
+        "explanation": "Incorrect. A beneficial interest under a trust cannot be protected by notice (s 33 LRA 2002); a restriction is the appropriate entry, but protection by overriding interest remains available."
+      },
+      {
+        "key": "D",
+        "text": "The wife's interest does not bind the bank, because a spouse has only a personal right of occupation under the Family Law Act 1996.",
+        "explanation": "Incorrect. Home rights under the FLA 1996 are distinct from a beneficial interest arising from a financial contribution; home rights cannot be overriding, but her beneficial interest can be."
+      },
+      {
+        "key": "E",
+        "text": "The wife's beneficial interest under a trust overrides the bank's charge, because she was in actual occupation and her occupation would have been obvious on a reasonably careful inspection.",
+        "explanation": "Correct. Under Sch 3 para 2 LRA 2002 the interest of a person in actual occupation overrides a registered disposition, unless the occupation was not obvious on a reasonably careful inspection and the chargee had no actual knowledge, or the occupier failed to disclose when asked (Williams & Glyn's Bank v Boland)."
+      }
+    ],
+    "correct": "E",
+    "explanation": "A beneficial co-owner in actual occupation can bind a purchaser or chargee of registered land unless her interest has been overreached by payment to two trustees.",
+    "references": [
+      "Land Registration Act 2002, s 29, Sch 3 para 2",
+      "Williams & Glyn's Bank Ltd v Boland [1981] AC 487",
+      "City of London Building Society v Flegg [1988] AC 54",
+      "Law of Property Act 1925, ss 2, 27"
+    ]
+  },
+  {
+    "id": "land-004",
+    "subject": "land-law",
+    "topic": "Leases and licences",
+    "difficulty": "easy",
+    "scenario": "A property owner allows an individual to occupy a self-contained flat for 12 months at £1,100 per month under a document headed 'Licence Agreement'. The document states that 'no tenancy is created'. The occupier has the only set of keys; the owner has no right to enter except to carry out repairs on 24 hours' notice. No services are provided.",
+    "question": "Which of the following best describes the occupier's status?",
+    "options": [
+      {
+        "key": "A",
+        "text": "The occupier is a lodger, because the owner retains a right of entry.",
+        "explanation": "Incorrect. A limited right to enter for repairs is consistent with exclusive possession. A lodger receives attendance or services requiring unrestricted access."
+      },
+      {
+        "key": "B",
+        "text": "The occupier is a tenant at will, because no deed was executed.",
+        "explanation": "Incorrect. A lease of three years or less taking effect in possession at the best rent reasonably obtainable can be created informally (s 54(2) LPA 1925)."
+      },
+      {
+        "key": "C",
+        "text": "The occupier is a tenant, because the arrangement confers exclusive possession for a term at a rent.",
+        "explanation": "Correct. Under Street v Mountford, where residential accommodation is granted for a term at a rent with exclusive possession, a tenancy arises regardless of the label, unless an exceptional category applies."
+      },
+      {
+        "key": "D",
+        "text": "The occupier is a licensee, because rent is paid monthly rather than annually.",
+        "explanation": "Incorrect. The frequency of rent payments is irrelevant to the lease/licence distinction."
+      },
+      {
+        "key": "E",
+        "text": "The occupier is a licensee, because the parties expressly agreed that no tenancy is created.",
+        "explanation": "Incorrect. The label the parties attach is not decisive; the court looks at the substance of the arrangement."
+      }
+    ],
+    "correct": "C",
+    "explanation": "Exclusive possession, for a term, at a rent, creates a tenancy; sham labels are disregarded.",
+    "references": [
+      "Street v Mountford [1985] AC 809",
+      "Law of Property Act 1925, s 54(2)",
+      "Antoniades v Villiers [1990] 1 AC 417"
+    ]
+  },
+  {
+    "id": "land-005",
+    "subject": "land-law",
+    "topic": "Co-ownership – severance",
+    "difficulty": "hard",
+    "scenario": "Anna, Ben and Cara are the registered proprietors of a freehold house, holding both the legal title and the beneficial interest as joint tenants. Anna serves written notice on Ben and Cara stating that she wishes to sever the beneficial joint tenancy. Ben then dies, leaving all his property by will to his son.",
+    "question": "Which of the following best describes the beneficial ownership of the house after Ben's death?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Anna owns one-third as a tenant in common and Cara owns two-thirds.",
+        "explanation": "Correct. Anna's written notice under s 36(2) LPA 1925 severed her share, making her a tenant in common of one-third. Ben and Cara remained joint tenants of the other two-thirds; on Ben's death that share accrued to Cara by survivorship."
+      },
+      {
+        "key": "B",
+        "text": "Anna owns one-half and Cara owns one-half as tenants in common.",
+        "explanation": "Incorrect. Severance gives Anna a one-third share; she does not benefit from Ben's death."
+      },
+      {
+        "key": "C",
+        "text": "Cara owns the entire beneficial interest by survivorship.",
+        "explanation": "Incorrect. Survivorship does not apply to Anna's severed share."
+      },
+      {
+        "key": "D",
+        "text": "Anna, Cara and Ben's son each own one-third as tenants in common.",
+        "explanation": "Incorrect. Ben remained a joint tenant with Cara, so his interest passed by survivorship and not under his will."
+      },
+      {
+        "key": "E",
+        "text": "Anna and Cara own the house in equal shares as joint tenants.",
+        "explanation": "Incorrect. Anna severed her share, so she is no longer a joint tenant."
+      }
+    ],
+    "correct": "A",
+    "explanation": "Severance converts the severing joint tenant's interest into a tenancy in common; the right of survivorship continues between the remaining joint tenants. The legal title remains held as joint tenants (s 1(6) LPA 1925), now by Anna and Cara as trustees.",
+    "references": [
+      "Law of Property Act 1925, ss 1(6), 36(2)",
+      "Kinch v Bullard [1999] 1 WLR 423"
+    ]
+  }
+]
