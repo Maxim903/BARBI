@@ -1,0 +1,251 @@
+[
+  {
+    "id": "trusts-001",
+    "subject": "trusts",
+    "topic": "Certainty of objects",
+    "difficulty": "medium",
+    "scenario": "A settlor transfers £2 million to trustees to hold 'on trust to apply the income in such amounts and at such times as they in their absolute discretion think fit to or for the benefit of any of the employees and ex-employees of my company and their relatives and dependants'. It is impossible to draw up a complete list of all potential beneficiaries.",
+    "question": "Which of the following best describes the validity of the trust?",
+    "options": [
+      {
+        "key": "A",
+        "text": "The trust is valid, because for a discretionary trust it is sufficient that it can be said with certainty whether any given individual is or is not a member of the class.",
+        "explanation": "Correct. McPhail v Doulton adopted the 'is or is not' (given postulant) test for discretionary trusts. In Re Baden's Deed Trusts (No 2) the Court of Appeal held that 'relatives' and 'dependants' satisfied that test."
+      },
+      {
+        "key": "B",
+        "text": "The trust is void for uncertainty of objects, because a complete list of beneficiaries cannot be compiled.",
+        "explanation": "Incorrect. The complete list test (IRC v Broadway Cottages) applies to fixed trusts, not discretionary trusts."
+      },
+      {
+        "key": "C",
+        "text": "The trust is valid only if the trustees can identify at least one person who is clearly within the class.",
+        "explanation": "Incorrect. The 'one person' test (Re Barlow) applies to individual gifts subject to a condition precedent, not to discretionary trusts."
+      },
+      {
+        "key": "D",
+        "text": "The trust is void for administrative unworkability because the class is too large.",
+        "explanation": "Incorrect. Administrative unworkability (R v District Auditor, ex p West Yorkshire MCC) applies to classes so wide as not to form anything like a class, such as 'all the residents of West Yorkshire'. A company's employees and their relatives form a meaningful class."
+      },
+      {
+        "key": "E",
+        "text": "The trust is void because the trustees have an absolute discretion and so no beneficiary can enforce it.",
+        "explanation": "Incorrect. Objects of a discretionary trust can compel the trustees to consider exercising their discretion and to act properly."
+      }
+    ],
+    "correct": "A",
+    "explanation": "For discretionary trusts the test is whether it can be said with certainty that any given individual is or is not a member of the class (conceptual certainty), subject to administrative workability.",
+    "references": [
+      "McPhail v Doulton [1971] AC 424",
+      "Re Baden's Deed Trusts (No 2) [1973] Ch 9",
+      "IRC v Broadway Cottages Trust [1955] Ch 20",
+      "R v District Auditor, ex p West Yorkshire MCC [1986] RVR 24"
+    ]
+  },
+  {
+    "id": "trusts-002",
+    "subject": "trusts",
+    "topic": "Trustees' powers of investment",
+    "difficulty": "medium",
+    "scenario": "Two lay trustees hold £500,000 on trust for a beneficiary for life with remainder to her children. The trust deed is silent on investment. The trustees, who have no financial expertise, intend to invest the whole fund in shares of a single technology company recommended by a friend, without taking any professional advice.",
+    "question": "Which of the following best describes the trustees' duties under the Trustee Act 2000?",
+    "options": [
+      {
+        "key": "A",
+        "text": "The trustees may only invest in government securities, because the trust deed contains no express power.",
+        "explanation": "Incorrect. The Trustee Investments Act 1961 restrictions were replaced by the general power of investment in s 3 TA 2000."
+      },
+      {
+        "key": "B",
+        "text": "The trustees must obtain the beneficiaries' consent before making any investment.",
+        "explanation": "Incorrect. There is no general requirement for beneficiary consent to investment decisions."
+      },
+      {
+        "key": "C",
+        "text": "The trustees must invest to achieve the highest possible return regardless of risk.",
+        "explanation": "Incorrect. Trustees must act fairly between life tenant and remaindermen and consider risk; maximum return regardless of risk is not the duty (Cowan v Scargill concerned best financial interests, balancing risk and return)."
+      },
+      {
+        "key": "D",
+        "text": "The trustees must have regard to the standard investment criteria, including suitability and the need for diversification, and must obtain and consider proper advice unless they reasonably conclude it is unnecessary.",
+        "explanation": "Correct. Section 4 requires trustees to consider the suitability of investments and the need for diversification. Section 5 requires them to obtain and consider proper advice before investing, unless they reasonably conclude that it is unnecessary or inappropriate."
+      },
+      {
+        "key": "E",
+        "text": "The trustees may invest in any way they choose, because the trust deed is silent on investment.",
+        "explanation": "Incorrect. The general power of investment under s 3 TA 2000 applies, but it must be exercised in accordance with the standard investment criteria and advice requirements, and the statutory duty of care."
+      }
+    ],
+    "correct": "D",
+    "explanation": "The Trustee Act 2000 gives a general power of investment, subject to the standard investment criteria, the duty to take advice and the statutory duty of care in s 1.",
+    "references": [
+      "Trustee Act 2000, ss 1, 3, 4, 5",
+      "Cowan v Scargill [1985] Ch 270"
+    ]
+  },
+  {
+    "id": "wills-001",
+    "subject": "wills-estates",
+    "topic": "Formalities – witness beneficiary",
+    "difficulty": "easy",
+    "scenario": "A testator signs his will in the presence of his neighbour and his niece, both present at the same time, who each then sign as witnesses in his presence. The will leaves £20,000 to the niece and the residue to the testator's son.",
+    "question": "Which of the following best describes the effect of the niece witnessing the will?",
+    "options": [
+      {
+        "key": "A",
+        "text": "The will is valid, but the niece's gift passes to her children instead.",
+        "explanation": "Incorrect. Section 33 Wills Act 1837 (gifts to children who predecease) has no application here; the gift is simply void."
+      },
+      {
+        "key": "B",
+        "text": "The will is valid, but the gift of £20,000 to the niece is void, so the money falls into residue.",
+        "explanation": "Correct. The will complies with s 9 Wills Act 1837. Under s 15 a gift to an attesting witness (or a witness's spouse or civil partner) is void, and the void gift falls into residue."
+      },
+      {
+        "key": "C",
+        "text": "The will is invalid unless the niece disclaims her gift.",
+        "explanation": "Incorrect. Disclaimer is unnecessary; the gift is void by operation of law and the will stands."
+      },
+      {
+        "key": "D",
+        "text": "The whole will is invalid, because a beneficiary cannot act as a witness.",
+        "explanation": "Incorrect. Section 15 Wills Act 1837 invalidates the gift to the witness, not the will itself."
+      },
+      {
+        "key": "E",
+        "text": "The will is valid and the niece takes her gift, because there were two witnesses present.",
+        "explanation": "Incorrect. Section 15 applies even though two witnesses were present, unless there was a third, independent witness, making the niece's attestation superfluous (s 1 Wills Act 1968)."
+      }
+    ],
+    "correct": "B",
+    "explanation": "A gift to a witness or the witness's spouse/civil partner is void, but the will remains valid.",
+    "references": [
+      "Wills Act 1837, ss 9, 15",
+      "Wills Act 1968, s 1"
+    ]
+  },
+  {
+    "id": "wills-002",
+    "subject": "wills-estates",
+    "topic": "Intestacy – spouse and issue",
+    "difficulty": "medium",
+    "scenario": "A woman dies intestate on 10 February 2025, survived by her husband and their two adult children. Her net estate, excluding personal chattels, is worth £622,000.",
+    "question": "How will the estate be distributed?",
+    "options": [
+      {
+        "key": "A",
+        "text": "The husband takes the personal chattels and a statutory legacy of £270,000, with half the remainder absolutely.",
+        "explanation": "Incorrect. £270,000 was the statutory legacy for deaths between 6 February 2020 and 25 July 2023."
+      },
+      {
+        "key": "B",
+        "text": "The husband takes the entire estate.",
+        "explanation": "Incorrect. A surviving spouse takes the whole estate only where there is no surviving issue."
+      },
+      {
+        "key": "C",
+        "text": "The husband takes a life interest in half the residue, and the children take the remainder.",
+        "explanation": "Incorrect. Life interests for spouses were abolished for deaths on or after 1 October 2014 (Inheritance and Trustees' Powers Act 2014)."
+      },
+      {
+        "key": "D",
+        "text": "The estate is divided equally between the husband and the two children, one-third each.",
+        "explanation": "Incorrect. The intestacy rules do not divide the estate equally per capita."
+      },
+      {
+        "key": "E",
+        "text": "The husband takes the personal chattels, a statutory legacy of £322,000 and half of the remaining £300,000 absolutely; the children share the other half on the statutory trusts.",
+        "explanation": "Correct. Under s 46 Administration of Estates Act 1925 (as amended), the spouse takes personal chattels, the statutory legacy (£322,000 for deaths on or after 26 July 2023) and half the residue absolutely. The other half is held on the statutory trusts for the issue (s 47)."
+      }
+    ],
+    "correct": "E",
+    "explanation": "Spouse with issue: personal chattels + statutory legacy (£322,000) + half the residue absolutely; issue take the other half on the statutory trusts.",
+    "references": [
+      "Administration of Estates Act 1925, ss 46, 47",
+      "Administration of Estates Act 1925 (Fixed Net Sum) Order 2023",
+      "Inheritance and Trustees' Powers Act 2014"
+    ]
+  },
+  {
+    "id": "property-001",
+    "subject": "property-practice",
+    "topic": "Post-completion – SDLT",
+    "difficulty": "easy",
+    "scenario": "A solicitor acts for a buyer purchasing a freehold residential property in England for £550,000. Completion took place today. The buyer is not a first-time buyer and already owns another residential property.",
+    "question": "Within what period must the Stamp Duty Land Tax return be submitted and the tax paid?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Within 30 days of completion.",
+        "explanation": "Incorrect. The period was 30 days before 1 March 2019; it is now 14 days."
+      },
+      {
+        "key": "B",
+        "text": "Within the 30 working day priority period of the official search.",
+        "explanation": "Incorrect. That is the period within which the application for registration should be lodged at HM Land Registry to retain priority, not the SDLT deadline."
+      },
+      {
+        "key": "C",
+        "text": "Within 14 days of the effective date of the transaction, usually completion.",
+        "explanation": "Correct. Under s 76 Finance Act 2003 (as amended), the SDLT return must be delivered and the tax paid within 14 days after the effective date."
+      },
+      {
+        "key": "D",
+        "text": "Within two months of completion.",
+        "explanation": "Incorrect. Two months is the period within which an application for compulsory first registration must be made (s 6 LRA 2002); it is not the SDLT deadline."
+      },
+      {
+        "key": "E",
+        "text": "No return is required because the buyer will pay the higher rates for additional dwellings.",
+        "explanation": "Incorrect. Higher rates increase the tax payable; a return is still required."
+      }
+    ],
+    "correct": "C",
+    "explanation": "SDLT return and payment: within 14 days of the effective date. Land Registry application: within the 30 working day priority period of the OS1 search.",
+    "references": [
+      "Finance Act 2003, ss 76, 86",
+      "Land Registration Act 2002, s 6",
+      "Land Registration Rules 2003"
+    ]
+  },
+  {
+    "id": "criminal-006",
+    "subject": "criminal-law",
+    "topic": "Bail",
+    "difficulty": "medium",
+    "scenario": "A defendant is charged with burglary of a dwelling, an either-way offence. He has two previous convictions for failing to surrender to bail and was on bail for another offence when the alleged burglary was committed. The prosecution opposes bail.",
+    "question": "Which of the following best describes the court's approach to bail?",
+    "options": [
+      {
+        "key": "A",
+        "text": "The defendant has a presumption in favour of bail, but the court may refuse bail if satisfied there are substantial grounds for believing he would fail to surrender, commit further offences or interfere with witnesses.",
+        "explanation": "Correct. Section 4 Bail Act 1976 creates a general right to bail, displaced where an exception in Sch 1 Part I is satisfied. His record of failing to surrender and offending on bail are relevant factors (Sch 1 Part I, paras 2, 2A, 9)."
+      },
+      {
+        "key": "B",
+        "text": "The defendant must be granted bail because burglary is not an indictable-only offence.",
+        "explanation": "Incorrect. The right to bail applies to either-way offences, but it can be displaced by Sch 1 exceptions."
+      },
+      {
+        "key": "C",
+        "text": "The court can only refuse bail if the defendant is charged with murder.",
+        "explanation": "Incorrect. Murder has special provisions (s 115 Coroners and Justice Act 2008), but bail may be refused for many other offences."
+      },
+      {
+        "key": "D",
+        "text": "The court must grant unconditional bail, because conditions can be imposed only in the Crown Court.",
+        "explanation": "Incorrect. Magistrates may impose conditions under s 3(6) Bail Act 1976."
+      },
+      {
+        "key": "E",
+        "text": "The court must refuse bail because the defendant has previously failed to surrender.",
+        "explanation": "Incorrect. Previous failures to surrender are relevant factors, but there is no automatic refusal in this situation."
+      }
+    ],
+    "correct": "A",
+    "explanation": "There is a general right to bail, displaced where the court is satisfied there are substantial grounds for believing a Sch 1 exception applies.",
+    "references": [
+      "Bail Act 1976, ss 3, 4, Sch 1 Part I"
+    ]
+  }
+]
